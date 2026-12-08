@@ -1,0 +1,1442 @@
+[
+ {
+  "a": "KEEL",
+  "b": "INSERT_KEEL_167.5",
+  "vol_mm3": 8.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "KEEL",
+  "b": "INSERT_KEEL_192.5",
+  "vol_mm3": 8.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "WEB_VFL",
+  "b": "INSERT_VFL_37.0",
+  "vol_mm3": 19.8,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "WEB_VFL",
+  "b": "INSERT_VFL_110.0",
+  "vol_mm3": 19.8,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_VFL_37.0",
+  "b": "WEB_VFL_37.0_screw",
+  "vol_mm3": 49.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_VFL_110.0",
+  "b": "WEB_VFL_110.0_screw",
+  "vol_mm3": 49.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "WEB_VFR",
+  "b": "INSERT_VFR_37.0",
+  "vol_mm3": 19.8,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "WEB_VFR",
+  "b": "INSERT_VFR_110.0",
+  "vol_mm3": 19.8,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_VFR_37.0",
+  "b": "WEB_VFR_37.0_screw",
+  "vol_mm3": 49.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_VFR_110.0",
+  "b": "WEB_VFR_110.0_screw",
+  "vol_mm3": 49.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "WEB_VRL",
+  "b": "INSERT_VRL_37.0",
+  "vol_mm3": 19.8,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "WEB_VRL",
+  "b": "INSERT_VRL_110.0",
+  "vol_mm3": 19.8,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_VRL_37.0",
+  "b": "WEB_VRL_37.0_screw",
+  "vol_mm3": 49.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_VRL_110.0",
+  "b": "WEB_VRL_110.0_screw",
+  "vol_mm3": 49.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "WEB_VRR",
+  "b": "INSERT_VRR_37.0",
+  "vol_mm3": 19.8,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "WEB_VRR",
+  "b": "INSERT_VRR_110.0",
+  "vol_mm3": 19.8,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_VRR_37.0",
+  "b": "WEB_VRR_37.0_screw",
+  "vol_mm3": 49.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_VRR_110.0",
+  "b": "WEB_VRR_110.0_screw",
+  "vol_mm3": 49.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ARM_FL",
+  "b": "INSERT_ARM_FL_135.5",
+  "vol_mm3": 8.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ARM_FL",
+  "b": "INSERT_ARM_FL_162.5",
+  "vol_mm3": 8.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_ARM_FL_135.5",
+  "b": "ARM_TOP_FL_135.5_screw",
+  "vol_mm3": 43.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_ARM_FL_162.5",
+  "b": "ARM_TOP_FL_162.5_screw",
+  "vol_mm3": 43.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ARM_FR",
+  "b": "INSERT_ARM_FR_135.5",
+  "vol_mm3": 8.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ARM_FR",
+  "b": "INSERT_ARM_FR_162.5",
+  "vol_mm3": 8.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_ARM_FR_135.5",
+  "b": "ARM_TOP_FR_135.5_screw",
+  "vol_mm3": 43.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_ARM_FR_162.5",
+  "b": "ARM_TOP_FR_162.5_screw",
+  "vol_mm3": 43.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ARM_RL",
+  "b": "INSERT_ARM_RL_135.5",
+  "vol_mm3": 8.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ARM_RL",
+  "b": "INSERT_ARM_RL_162.5",
+  "vol_mm3": 8.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_ARM_RL_135.5",
+  "b": "ARM_TOP_RL_135.5_screw",
+  "vol_mm3": 43.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_ARM_RL_162.5",
+  "b": "ARM_TOP_RL_162.5_screw",
+  "vol_mm3": 43.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ARM_RR",
+  "b": "INSERT_ARM_RR_135.5",
+  "vol_mm3": 8.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ARM_RR",
+  "b": "INSERT_ARM_RR_162.5",
+  "vol_mm3": 8.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_ARM_RR_135.5",
+  "b": "ARM_TOP_RR_135.5_screw",
+  "vol_mm3": 43.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_ARM_RR_162.5",
+  "b": "ARM_TOP_RR_162.5_screw",
+  "vol_mm3": 43.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DVL_BRACKET",
+  "b": "INSERT_DVLB_167.5",
+  "vol_mm3": 8.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DVL_BRACKET",
+  "b": "INSERT_DVLB_192.5",
+  "vol_mm3": 8.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_DVLB_167.5",
+  "b": "DVLB_TOP_167.5_screw",
+  "vol_mm3": 43.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_KEEL_167.5",
+  "b": "DVLB_KEEL_167.5_screw",
+  "vol_mm3": 32.3,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_DVLB_192.5",
+  "b": "DVLB_TOP_192.5_screw",
+  "vol_mm3": 43.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_KEEL_192.5",
+  "b": "DVLB_KEEL_192.5_screw",
+  "vol_mm3": 32.3,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "LIGHT_BRKT_P_LOWER",
+  "b": "INSERT_LB_P_190.0",
+  "vol_mm3": 7.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "LIGHT_BRKT_P_LOWER",
+  "b": "INSERT_LB_P_204.0",
+  "vol_mm3": 7.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "LIGHT_BRKT_P_LOWER",
+  "b": "INSERT_LBC_P_139.5",
+  "vol_mm3": 5.2,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "LIGHT_BRKT_P_LOWER",
+  "b": "INSERT_LBC_P_186.5",
+  "vol_mm3": 5.2,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_LB_P_190.0",
+  "b": "LB_P_190.0_screw",
+  "vol_mm3": 18.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_LB_P_204.0",
+  "b": "LB_P_204.0_screw",
+  "vol_mm3": 18.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_LBC_P_139.5",
+  "b": "LBC_P_139.5_screw",
+  "vol_mm3": 18.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_LBC_P_186.5",
+  "b": "LBC_P_186.5_screw",
+  "vol_mm3": 18.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "LIGHT_BRKT_S_LOWER",
+  "b": "INSERT_LB_S_190.0",
+  "vol_mm3": 7.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "LIGHT_BRKT_S_LOWER",
+  "b": "INSERT_LB_S_204.0",
+  "vol_mm3": 7.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "LIGHT_BRKT_S_LOWER",
+  "b": "INSERT_LBC_S_139.5",
+  "vol_mm3": 5.2,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "LIGHT_BRKT_S_LOWER",
+  "b": "INSERT_LBC_S_186.5",
+  "vol_mm3": 5.2,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_LB_S_190.0",
+  "b": "LB_S_190.0_screw",
+  "vol_mm3": 18.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_LB_S_204.0",
+  "b": "LB_S_204.0_screw",
+  "vol_mm3": 18.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_LBC_S_139.5",
+  "b": "LBC_S_139.5_screw",
+  "vol_mm3": 18.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "INSERT_LBC_S_186.5",
+  "b": "LBC_S_186.5_screw",
+  "vol_mm3": 18.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FLANGE4_FWD",
+  "b": "DOME4_SCREW_0",
+  "vol_mm3": 6.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FLANGE4_FWD",
+  "b": "DOME4_SCREW_1",
+  "vol_mm3": 6.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FLANGE4_FWD",
+  "b": "DOME4_SCREW_2",
+  "vol_mm3": 6.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FLANGE4_FWD",
+  "b": "DOME4_SCREW_3",
+  "vol_mm3": 6.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FLANGE4_FWD",
+  "b": "DOME4_SCREW_4",
+  "vol_mm3": 6.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FLANGE4_FWD",
+  "b": "DOME4_SCREW_5",
+  "vol_mm3": 6.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FLANGE4_AFT",
+  "b": "CAP4_SCREW_0",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FLANGE4_AFT",
+  "b": "CAP4_SCREW_1",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FLANGE4_AFT",
+  "b": "CAP4_SCREW_2",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FLANGE4_AFT",
+  "b": "CAP4_SCREW_3",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FLANGE4_AFT",
+  "b": "CAP4_SCREW_4",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FLANGE4_AFT",
+  "b": "CAP4_SCREW_5",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DOME4_RING",
+  "b": "DOME4_SCREW_0",
+  "vol_mm3": 40.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DOME4_RING",
+  "b": "DOME4_SCREW_1",
+  "vol_mm3": 40.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DOME4_RING",
+  "b": "DOME4_SCREW_2",
+  "vol_mm3": 40.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DOME4_RING",
+  "b": "DOME4_SCREW_3",
+  "vol_mm3": 40.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DOME4_RING",
+  "b": "DOME4_SCREW_4",
+  "vol_mm3": 40.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DOME4_RING",
+  "b": "DOME4_SCREW_5",
+  "vol_mm3": 40.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_O105_VFL",
+  "vol_mm3": 30.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_O135_VRL",
+  "vol_mm3": 30.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_O165_FL",
+  "vol_mm3": 30.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_O195_RL",
+  "vol_mm3": 30.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_O225_BATT_P",
+  "vol_mm3": 30.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_O75_VFR",
+  "vol_mm3": 30.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_O45_VRR",
+  "vol_mm3": 30.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_O15_FR",
+  "vol_mm3": 30.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_O345_RR",
+  "vol_mm3": 30.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_O315_BATT_S",
+  "vol_mm3": 30.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_O270_SPARE",
+  "vol_mm3": 2.3,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_I180_LIGHT_P",
+  "vol_mm3": 30.2,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_I0_LIGHT_S",
+  "vol_mm3": 30.2,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_I240_DVL",
+  "vol_mm3": 30.2,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "PEN_I300_DOWNCAM",
+  "vol_mm3": 30.2,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "KILL_I60__KILL",
+  "vol_mm3": 2.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "VENT_I120",
+  "vol_mm3": 2.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "ENDCAP4_18H",
+  "b": "BAR30",
+  "vol_mm3": 2.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "PEN_I180_LIGHT_P",
+  "b": "WLNUT_I180",
+  "vol_mm3": 5.5,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "PEN_I0_LIGHT_S",
+  "b": "WLNUT_I0",
+  "vol_mm3": 5.5,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "PEN_I240_DVL",
+  "b": "WLNUT_I240",
+  "vol_mm3": 5.5,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "PEN_I300_DOWNCAM",
+  "b": "WLNUT_I300",
+  "vol_mm3": 5.5,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "KILL_I60__KILL",
+  "b": "WLNUT_I60",
+  "vol_mm3": 24.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "VENT_I120",
+  "b": "VENT_PLUG_HULL",
+  "vol_mm3": 67.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_TUBE",
+  "b": "POD_P_FLANGE_FWD",
+  "vol_mm3": 4.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_TUBE",
+  "b": "POD_P_FLANGE_AFT",
+  "vol_mm3": 4.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_FLANGE_FWD",
+  "b": "POD_P_FWD_SCREW_0",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_FLANGE_FWD",
+  "b": "POD_P_FWD_SCREW_1",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_FLANGE_FWD",
+  "b": "POD_P_FWD_SCREW_2",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_FLANGE_FWD",
+  "b": "POD_P_FWD_SCREW_3",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_FLANGE_FWD",
+  "b": "POD_P_FWD_SCREW_4",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_FLANGE_FWD",
+  "b": "POD_P_FWD_SCREW_5",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_FLANGE_AFT",
+  "b": "POD_P_AFT_SCREW_0",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_FLANGE_AFT",
+  "b": "POD_P_AFT_SCREW_1",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_FLANGE_AFT",
+  "b": "POD_P_AFT_SCREW_2",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_FLANGE_AFT",
+  "b": "POD_P_AFT_SCREW_3",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_FLANGE_AFT",
+  "b": "POD_P_AFT_SCREW_4",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_FLANGE_AFT",
+  "b": "POD_P_AFT_SCREW_5",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_CAP_AFT",
+  "b": "POD_P_POWER_45",
+  "vol_mm3": 30.2,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_CAP_AFT",
+  "b": "POD_P_BLANK_135",
+  "vol_mm3": 2.5,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_CAP_AFT",
+  "b": "POD_P_BLANK_225",
+  "vol_mm3": 2.5,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_P_CAP_AFT",
+  "b": "POD_P_VENT",
+  "vol_mm3": 2.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_TUBE",
+  "b": "POD_S_FLANGE_FWD",
+  "vol_mm3": 4.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_TUBE",
+  "b": "POD_S_FLANGE_AFT",
+  "vol_mm3": 4.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_FLANGE_FWD",
+  "b": "POD_S_FWD_SCREW_0",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_FLANGE_FWD",
+  "b": "POD_S_FWD_SCREW_1",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_FLANGE_FWD",
+  "b": "POD_S_FWD_SCREW_2",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_FLANGE_FWD",
+  "b": "POD_S_FWD_SCREW_3",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_FLANGE_FWD",
+  "b": "POD_S_FWD_SCREW_4",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_FLANGE_FWD",
+  "b": "POD_S_FWD_SCREW_5",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_FLANGE_AFT",
+  "b": "POD_S_AFT_SCREW_0",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_FLANGE_AFT",
+  "b": "POD_S_AFT_SCREW_1",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_FLANGE_AFT",
+  "b": "POD_S_AFT_SCREW_2",
+  "vol_mm3": 7.6,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_FLANGE_AFT",
+  "b": "POD_S_AFT_SCREW_3",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_FLANGE_AFT",
+  "b": "POD_S_AFT_SCREW_4",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_FLANGE_AFT",
+  "b": "POD_S_AFT_SCREW_5",
+  "vol_mm3": 7.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_CAP_AFT",
+  "b": "POD_S_BLANK_45",
+  "vol_mm3": 2.5,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_CAP_AFT",
+  "b": "POD_S_POWER_135",
+  "vol_mm3": 30.2,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_CAP_AFT",
+  "b": "POD_S_VENT",
+  "vol_mm3": 2.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "POD_S_CAP_AFT",
+  "b": "POD_S_BLANK_315",
+  "vol_mm3": 2.5,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "T200_FL__T200_BODY",
+  "b": "PAD_FL_5.25_0.0",
+  "vol_mm3": 52.1,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "T200_FL__BRASS",
+  "b": "PAD_FL_5.25_0.0",
+  "vol_mm3": 33.5,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "T200_FL__BRASS",
+  "b": "PAD_FL_-4.25_0.0",
+  "vol_mm3": 6.3,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "T200_FL__BRASS",
+  "b": "PAD_FL_14.75_0.0",
+  "vol_mm3": 6.3,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "T200_FL__BRASS",
+  "b": "PAD_FL_5.25_9.5",
+  "vol_mm3": 6.3,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "T200_FL__BRASS",
+  "b": "PAD_FL_5.25_-9.5",
+  "vol_mm3": 6.3,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "T200_FR_s5",
+  "b": "PAD_FR_5.25_0.0",
+  "vol_mm3": 52.1,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "T200_FR_s10",
+  "b": "PAD_FR_5.25_0.0",
+  "vol_mm3": 33.5,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "T200_RL_s5",
+  "b": "PAD_RL_5.25_0.0",
+  "vol_mm3": 52.1,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "T200_RL_s6",
+  "b": "PAD_RL_5.25_-9.5",
+  "vol_mm3": 6.3,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "T200_RL_s10",
+  "b": "PAD_RL_5.25_0.0",
+  "vol_mm3": 33.5,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "T200_RR__T200_BODY",
+  "b": "PAD_RR_5.25_0.0",
+  "vol_mm3": 52.1,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "T200_RR__BRASS",
+  "b": "PAD_RR_5.25_0.0",
+  "vol_mm3": 33.5,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DVL_A50__PEEK",
+  "b": "DVL_SCREW_192.0_40.0",
+  "vol_mm3": 5.4,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DVL_A50__PEEK",
+  "b": "DVL_SCREW_168.0_40.0",
+  "vol_mm3": 5.4,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DVL_A50__PEEK",
+  "b": "DVL_SCREW_180.0_52.0",
+  "vol_mm3": 5.4,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DVL_A50__PEEK",
+  "b": "DVL_SCREW_180.0_28.0",
+  "vol_mm3": 5.4,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DCAM_WINDOW",
+  "b": "DCAM_WIN_SCREW_0",
+  "vol_mm3": 19.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DCAM_WINDOW",
+  "b": "DCAM_WIN_SCREW_1",
+  "vol_mm3": 19.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DCAM_WINDOW",
+  "b": "DCAM_WIN_SCREW_2",
+  "vol_mm3": 19.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DCAM_WINDOW",
+  "b": "DCAM_WIN_SCREW_3",
+  "vol_mm3": 19.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DCAM_WINDOW",
+  "b": "DCAM_WIN_SCREW_4",
+  "vol_mm3": 19.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DCAM_WINDOW",
+  "b": "DCAM_WIN_SCREW_5",
+  "vol_mm3": 19.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DCAM_CAP",
+  "b": "DCAM_PEN",
+  "vol_mm3": 29.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DCAM_CAP",
+  "b": "DCAM_VENT",
+  "vol_mm3": 2.4,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "DCAM_CAP",
+  "b": "DCAM_NUT_-50.0",
+  "vol_mm3": -1.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "TRAY",
+  "b": "INSERT_TRAY_-100.0_-40.1",
+  "vol_mm3": 22.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "TRAY",
+  "b": "INSERT_TRAY_-100.0_40.1",
+  "vol_mm3": 22.0,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "TRAY",
+  "b": "INSERT_TRAY_-48.5_-40.1",
+  "vol_mm3": 23.1,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "TRAY",
+  "b": "INSERT_TRAY_-48.5_40.1",
+  "vol_mm3": 23.1,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "TRAY",
+  "b": "INSERT_TRAY_3.0_-40.1",
+  "vol_mm3": 23.1,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "TRAY",
+  "b": "INSERT_TRAY_3.0_40.1",
+  "vol_mm3": 23.1,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "THERMAL_RING",
+  "b": "THERMAL_BRIDGE_SCREW_P",
+  "vol_mm3": 10.3,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "THERMAL_RING",
+  "b": "THERMAL_BRIDGE_SCREW_S",
+  "vol_mm3": 10.3,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "SPREADER_SCREW_-100.0_-40.1",
+  "b": "INSERT_TRAY_-100.0_-40.1",
+  "vol_mm3": 10.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "SPREADER_SCREW_-100.0_40.1",
+  "b": "INSERT_TRAY_-100.0_40.1",
+  "vol_mm3": 10.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "SPREADER_SCREW_-48.5_-40.1",
+  "b": "INSERT_TRAY_-48.5_-40.1",
+  "vol_mm3": 10.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "SPREADER_SCREW_-48.5_40.1",
+  "b": "INSERT_TRAY_-48.5_40.1",
+  "vol_mm3": 10.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "SPREADER_SCREW_3.0_-40.1",
+  "b": "INSERT_TRAY_3.0_-40.1",
+  "vol_mm3": 10.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "SPREADER_SCREW_3.0_40.1",
+  "b": "INSERT_TRAY_3.0_40.1",
+  "vol_mm3": 10.9,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FOAM_ROD_-150.0",
+  "b": "WING_-150.0_1",
+  "vol_mm3": 137.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FOAM_ROD_-150.0",
+  "b": "WING_-150.0_-1",
+  "vol_mm3": 137.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FOAM_ROD_-20.0",
+  "b": "WING_-20.0_1",
+  "vol_mm3": 137.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FOAM_ROD_-20.0",
+  "b": "WING_-20.0_-1",
+  "vol_mm3": 137.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FOAM_ROD_20.0",
+  "b": "WING_20.0_1",
+  "vol_mm3": 137.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FOAM_ROD_20.0",
+  "b": "WING_20.0_-1",
+  "vol_mm3": 137.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FOAM_ROD_150.0",
+  "b": "WING_150.0_1",
+  "vol_mm3": 137.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "FOAM_ROD_150.0",
+  "b": "WING_150.0_-1",
+  "vol_mm3": 137.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "BALLAST_P_38.0",
+  "b": "BALLAST_P_38.0_screw",
+  "vol_mm3": 23.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "BALLAST_P_78.0",
+  "b": "BALLAST_P_78.0_screw",
+  "vol_mm3": 23.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "BALLAST_S_38.0",
+  "b": "BALLAST_S_38.0_screw",
+  "vol_mm3": 23.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "BALLAST_S_78.0",
+  "b": "BALLAST_S_78.0_screw",
+  "vol_mm3": 23.7,
+  "kind": "thread/insert engagement (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_P",
+  "b": "CABLE_FL_FEED",
+  "vol_mm3": 37.5,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_P",
+  "b": "CABLE_FL_TAIL",
+  "vol_mm3": 256.9,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_P",
+  "b": "CABLE_RL_FEED",
+  "vol_mm3": 322.9,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_P",
+  "b": "CABLE_RL_TAIL",
+  "vol_mm3": 327.5,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_P",
+  "b": "CABLE_VFL_FEED",
+  "vol_mm3": 293.7,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_P",
+  "b": "CABLE_VFL_TAIL",
+  "vol_mm3": 29.6,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_P",
+  "b": "CABLE_VRL_FEED",
+  "vol_mm3": 293.7,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_P",
+  "b": "CABLE_VRL_TAIL",
+  "vol_mm3": 111.6,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_P",
+  "b": "CABLE_LIGHT_P_FEED",
+  "vol_mm3": 142.0,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_P",
+  "b": "CABLE_LIGHT_P_TAIL",
+  "vol_mm3": 93.2,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_P",
+  "b": "CABLE_DVL_FEED",
+  "vol_mm3": 142.0,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_P",
+  "b": "CABLE_DVL_TAIL",
+  "vol_mm3": 84.3,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_FL_TAIL",
+  "b": "CABLE_RL_TAIL",
+  "vol_mm3": 93.8,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_FL_TAIL",
+  "b": "CABLE_VFL_TAIL",
+  "vol_mm3": 78.1,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_FL_TAIL",
+  "b": "CABLE_VRL_TAIL",
+  "vol_mm3": 154.8,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_FL_TAIL",
+  "b": "CABLE_LIGHT_P_TAIL",
+  "vol_mm3": 80.4,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_FL_TAIL",
+  "b": "CABLE_DVL_TAIL",
+  "vol_mm3": 47.6,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_RL_TAIL",
+  "b": "CABLE_VFL_TAIL",
+  "vol_mm3": 38.8,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_RL_TAIL",
+  "b": "CABLE_VRL_TAIL",
+  "vol_mm3": 53.2,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_RL_TAIL",
+  "b": "CABLE_LIGHT_P_TAIL",
+  "vol_mm3": 74.8,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_RL_TAIL",
+  "b": "CABLE_DVL_TAIL",
+  "vol_mm3": 88.4,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_VFL_TAIL",
+  "b": "CABLE_VRL_TAIL",
+  "vol_mm3": 170.3,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_VFL_TAIL",
+  "b": "CABLE_LIGHT_P_TAIL",
+  "vol_mm3": 41.4,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_VFL_TAIL",
+  "b": "CABLE_DVL_TAIL",
+  "vol_mm3": 31.3,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_VRL_TAIL",
+  "b": "CABLE_LIGHT_P_TAIL",
+  "vol_mm3": 54.0,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_VRL_TAIL",
+  "b": "CABLE_DVL_TAIL",
+  "vol_mm3": 34.7,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_LIGHT_P_TAIL",
+  "b": "CABLE_DVL_TAIL",
+  "vol_mm3": 76.1,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_HARNESS_S",
+  "b": "CABLE_FR_FEED",
+  "vol_mm3": 37.5,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_S",
+  "b": "CABLE_FR_TAIL",
+  "vol_mm3": 256.8,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_S",
+  "b": "CABLE_RR_FEED",
+  "vol_mm3": 322.9,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_S",
+  "b": "CABLE_RR_TAIL",
+  "vol_mm3": 327.6,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_S",
+  "b": "CABLE_VFR_FEED",
+  "vol_mm3": 293.7,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_S",
+  "b": "CABLE_VFR_TAIL",
+  "vol_mm3": 29.6,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_S",
+  "b": "CABLE_VRR_FEED",
+  "vol_mm3": 293.7,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_S",
+  "b": "CABLE_VRR_TAIL",
+  "vol_mm3": 111.6,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_S",
+  "b": "CABLE_LIGHT_S_FEED",
+  "vol_mm3": 142.0,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_S",
+  "b": "CABLE_LIGHT_S_TAIL",
+  "vol_mm3": 93.2,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_S",
+  "b": "CABLE_DOWNCAM_FEED",
+  "vol_mm3": 142.0,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_HARNESS_S",
+  "b": "CABLE_DOWNCAM_TAIL",
+  "vol_mm3": 84.3,
+  "kind": "harness join / breakout (intended)"
+ },
+ {
+  "a": "CABLE_FR_TAIL",
+  "b": "CABLE_RR_TAIL",
+  "vol_mm3": 93.8,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_FR_TAIL",
+  "b": "CABLE_VFR_TAIL",
+  "vol_mm3": 78.1,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_FR_TAIL",
+  "b": "CABLE_VRR_TAIL",
+  "vol_mm3": 154.8,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_FR_TAIL",
+  "b": "CABLE_LIGHT_S_TAIL",
+  "vol_mm3": 80.4,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_FR_TAIL",
+  "b": "CABLE_DOWNCAM_TAIL",
+  "vol_mm3": 47.6,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_RR_TAIL",
+  "b": "CABLE_VFR_TAIL",
+  "vol_mm3": 38.8,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_RR_TAIL",
+  "b": "CABLE_VRR_TAIL",
+  "vol_mm3": 53.2,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_RR_TAIL",
+  "b": "CABLE_LIGHT_S_TAIL",
+  "vol_mm3": 74.9,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_RR_TAIL",
+  "b": "CABLE_DOWNCAM_TAIL",
+  "vol_mm3": 88.3,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_VFR_TAIL",
+  "b": "CABLE_VRR_TAIL",
+  "vol_mm3": 170.3,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_VFR_TAIL",
+  "b": "CABLE_LIGHT_S_TAIL",
+  "vol_mm3": 41.4,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_VFR_TAIL",
+  "b": "CABLE_DOWNCAM_TAIL",
+  "vol_mm3": 31.3,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_VRR_TAIL",
+  "b": "CABLE_LIGHT_S_TAIL",
+  "vol_mm3": 54.0,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_VRR_TAIL",
+  "b": "CABLE_DOWNCAM_TAIL",
+  "vol_mm3": 34.7,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ },
+ {
+  "a": "CABLE_LIGHT_S_TAIL",
+  "b": "CABLE_DOWNCAM_TAIL",
+  "vol_mm3": 76.1,
+  "kind": "tails inside 20 mm breakout boot (intended; centre-line clearance checked in cablecheck.py)"
+ }
+]

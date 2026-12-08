@@ -1,0 +1,146 @@
+[
+ [
+  "ARM_FL",
+  "T200_FL__T200_BODY",
+  0.0,
+  "corner arm to duct outside the pad (pad face is the bolted contact)"
+ ],
+ [
+  "WEB_VFL",
+  "T200_VFL__T200_BODY",
+  0.0,
+  "web to duct outside the pad"
+ ],
+ [
+  "FOAM_MID",
+  "SIDE_PLATE_P",
+  1.0,
+  "foam block to side plate (spec 1 mm)"
+ ],
+ [
+  "FOAM_FWD",
+  "DOME4_RING",
+  3.26,
+  "foam saddle to dome-ring ears"
+ ],
+ [
+  "FOAM_MID",
+  "HULL_TUBE",
+  3.35,
+  "foam saddle to hull"
+ ],
+ [
+  "HULL_TUBE",
+  "BULKHEAD_FWD",
+  1.35,
+  "hull to saddle (liner fills)"
+ ],
+ [
+  "POD_P_TUBE",
+  "BULKHEAD_FWD",
+  1.75,
+  "pod to bulkhead hole (liner fills)"
+ ],
+ [
+  "POD_P_CAP_FWD",
+  "BULKHEAD_FWD",
+  32.66,
+  "pod cap ears to keyed hole"
+ ],
+ [
+  "TRAY",
+  "HULL_TUBE",
+  1.74,
+  "electronics tray to hull bore (removable)"
+ ],
+ [
+  "JETSON_PCB",
+  "HULL_TUBE",
+  8.37,
+  "Jetson to hull bore"
+ ],
+ [
+  "XT90_20.0",
+  "HULL_TUBE",
+  3.69,
+  "XT90 to hull bore"
+ ],
+ [
+  "TILT_SERVO",
+  "HULL_TUBE",
+  7.41,
+  "tilt servo to hull bore"
+ ],
+ [
+  "FWD_CAMERA__PCB",
+  "DOME4",
+  33.91,
+  "camera to dome"
+ ],
+ [
+  "THERMAL_RING",
+  "FLANGE4_AFT",
+  0.05,
+  "ring OD to flange bore (contact by design)"
+ ],
+ [
+  "T200_VFL__T200_BODY",
+  "T200_VRL__T200_BODY",
+  null,
+  "adjacent vertical thrusters (name not found)"
+ ],
+ [
+  "T200_FL__T200_BODY",
+  "LIGHT_BRKT_P_LOWER",
+  12.0,
+  "thruster to light clamp"
+ ],
+ [
+  "LIGHT_BRKT_P_LOWER",
+  "ARM_FL",
+  2.0,
+  "light clamp to corner arm"
+ ],
+ [
+  "DCAM_CLAMP_BLOCK",
+  "POD_S_CAP_FWD",
+  8.35,
+  "down-cam clamp to stbd pod cap"
+ ],
+ [
+  "DVL_BRACKET",
+  "POD_P_CAP_FWD",
+  18.35,
+  "DVL bracket to port pod cap"
+ ],
+ [
+  "DVL_A50__PEEK",
+  "KEEL",
+  0.0,
+  "DVL to keel"
+ ],
+ [
+  "WING_20.0_1",
+  "WEB_VFL",
+  4.0,
+  "foam-rod wing nut to thruster web"
+ ],
+ [
+  "BALLAST_P_78.0",
+  "BH_SP_FWD_1_-136.0_screw",
+  8.75,
+  "ballast plate to angle bolt head"
+ ],
+ [
+  "HARNESS_P",
+  "BULKHEAD_AFT",
+  1.0,
+  "harness to bulkhead window"
+ ],
+ [
+  "HARNESS_P",
+  "POD_P_TUBE",
+  65.44,
+  "harness to pod"
+ ]
+]

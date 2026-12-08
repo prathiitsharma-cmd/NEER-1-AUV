@@ -1,0 +1,9 @@
+# vendor CAD is downloaded by fetch_vendor.sh, never committed
+vendor/*
+!vendor/MANIFEST.tsv
+# large generated assemblies
+out/*.step
+out/*.glb
+out/renders/
+__pycache__/
+*.pyc

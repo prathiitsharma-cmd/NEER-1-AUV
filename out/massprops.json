@@ -1,0 +1,9700 @@
+{
+ "summary": {
+  "mass_kg": 15.776,
+  "disp_L": 16.673,
+  "net_buoy_kg": 0.897,
+  "net_buoy_pool_kg": 0.83,
+  "net_buoy_sea_kg": 1.314,
+  "CG": [
+   11.6,
+   -0.1,
+   -13.8
+  ],
+  "CB": [
+   13.5,
+   -0.4,
+   27.2
+  ],
+  "BG_mm": 41.1
+ },
+ "groups": {
+  "FRAME": [
+   2.548,
+   2.539
+  ],
+  "FASTENERS": [
+   0.795,
+   0.098
+  ],
+  "SENSORS": [
+   0.81,
+   0.403
+  ],
+  "HULL": [
+   1.518,
+   0.104
+  ],
+  "PODS": [
+   4.439,
+   0.032
+  ],
+  "THRUSTERS": [
+   2.752,
+   1.504
+  ],
+  "ELECTRONICS": [
+   0.545,
+   0.0
+  ],
+  "FOAM_BALLAST": [
+   2.291,
+   5.072
+  ],
+  "CABLES": [
+   0.08,
+   0.014
+  ],
+  "ENVELOPE": [
+   0.0,
+   6.908
+  ]
+ },
+ "rows": [
+  {
+   "name": "SIDE_PLATE_P",
+   "group": "FRAME",
+   "mass_kg": 0.656,
+   "disp_cm3": 690.53,
+   "c": [
+    -0.5,
+    125.0,
+    16.0
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "SIDE_PLATE_S",
+   "group": "FRAME",
+   "mass_kg": 0.656,
+   "disp_cm3": 690.53,
+   "c": [
+    -0.5,
+    -125.0,
+    16.0
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "BULKHEAD_FWD",
+   "group": "FRAME",
+   "mass_kg": 0.25086,
+   "disp_cm3": 264.06,
+   "c": [
+    90.0,
+    0.0,
+    -36.3
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "HULL_STRAP_FWD",
+   "group": "FRAME",
+   "mass_kg": 0.02734,
+   "disp_cm3": 28.78,
+   "c": [
+    90.0,
+    0.0,
+    101.3
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "FISHPLATE_FWD_P",
+   "group": "FRAME",
+   "mass_kg": 0.00454,
+   "disp_cm3": 1.68,
+   "c": [
+    96.5,
+    75.0,
+    93.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_1_84.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    98.4,
+    75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_1_84.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00353,
+   "disp_cm3": 0.44,
+   "c": [
+    90.5,
+    75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_1_84.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    84.6,
+    75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_1_84.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00121,
+   "disp_cm3": 0.15,
+   "c": [
+    81.8,
+    75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_1_101.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    98.4,
+    75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_1_101.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00353,
+   "disp_cm3": 0.44,
+   "c": [
+    90.5,
+    75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_1_101.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    84.6,
+    75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_1_101.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00121,
+   "disp_cm3": 0.15,
+   "c": [
+    81.8,
+    75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISHPLATE_FWD_S",
+   "group": "FRAME",
+   "mass_kg": 0.00454,
+   "disp_cm3": 1.68,
+   "c": [
+    96.5,
+    -75.0,
+    93.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_-1_84.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    98.4,
+    -75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_-1_84.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00353,
+   "disp_cm3": 0.44,
+   "c": [
+    90.5,
+    -75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_-1_84.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    84.6,
+    -75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_-1_84.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00121,
+   "disp_cm3": 0.15,
+   "c": [
+    81.8,
+    -75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_-1_101.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    98.4,
+    -75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_-1_101.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00353,
+   "disp_cm3": 0.44,
+   "c": [
+    90.5,
+    -75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_-1_101.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    84.6,
+    -75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_FWD_-1_101.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00121,
+   "disp_cm3": 0.15,
+   "c": [
+    81.8,
+    -75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "LINER_HULL_FWD",
+   "group": "FRAME",
+   "mass_kg": 0.00564,
+   "disp_cm3": 4.9,
+   "c": [
+    90.0,
+    -0.0,
+    38.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "LINER_POD_FWD_1",
+   "group": "FRAME",
+   "mass_kg": 0.00558,
+   "disp_cm3": 4.85,
+   "c": [
+    90.0,
+    60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "LINER_POD_FWD_-1",
+   "group": "FRAME",
+   "mass_kg": 0.00558,
+   "disp_cm3": 4.85,
+   "c": [
+    90.0,
+    -60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "BULKHEAD_AFT",
+   "group": "FRAME",
+   "mass_kg": 0.25176,
+   "disp_cm3": 265.01,
+   "c": [
+    -90.0,
+    0.0,
+    -36.3
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "HULL_STRAP_AFT",
+   "group": "FRAME",
+   "mass_kg": 0.02734,
+   "disp_cm3": 28.78,
+   "c": [
+    -90.0,
+    0.0,
+    101.3
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "FISHPLATE_AFT_P",
+   "group": "FRAME",
+   "mass_kg": 0.00454,
+   "disp_cm3": 1.68,
+   "c": [
+    -96.5,
+    75.0,
+    93.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_1_84.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    -98.4,
+    75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_1_84.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00353,
+   "disp_cm3": 0.44,
+   "c": [
+    -90.5,
+    75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_1_84.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    -84.6,
+    75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_1_84.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00121,
+   "disp_cm3": 0.15,
+   "c": [
+    -81.8,
+    75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_1_101.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    -98.4,
+    75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_1_101.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00353,
+   "disp_cm3": 0.44,
+   "c": [
+    -90.5,
+    75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_1_101.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    -84.6,
+    75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_1_101.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00121,
+   "disp_cm3": 0.15,
+   "c": [
+    -81.8,
+    75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISHPLATE_AFT_S",
+   "group": "FRAME",
+   "mass_kg": 0.00454,
+   "disp_cm3": 1.68,
+   "c": [
+    -96.5,
+    -75.0,
+    93.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_-1_84.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    -98.4,
+    -75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_-1_84.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00353,
+   "disp_cm3": 0.44,
+   "c": [
+    -90.5,
+    -75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_-1_84.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    -84.6,
+    -75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_-1_84.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00121,
+   "disp_cm3": 0.15,
+   "c": [
+    -81.8,
+    -75.0,
+    84.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_-1_101.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    -98.4,
+    -75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_-1_101.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00353,
+   "disp_cm3": 0.44,
+   "c": [
+    -90.5,
+    -75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_-1_101.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    -84.6,
+    -75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "FISH_AFT_-1_101.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00121,
+   "disp_cm3": 0.15,
+   "c": [
+    -81.8,
+    -75.0,
+    101.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "LINER_HULL_AFT",
+   "group": "FRAME",
+   "mass_kg": 0.00564,
+   "disp_cm3": 4.9,
+   "c": [
+    -90.0,
+    -0.0,
+    38.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "LINER_POD_AFT_1",
+   "group": "FRAME",
+   "mass_kg": 0.00558,
+   "disp_cm3": 4.85,
+   "c": [
+    -90.0,
+    60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "LINER_POD_AFT_-1",
+   "group": "FRAME",
+   "mass_kg": 0.00558,
+   "disp_cm3": 4.85,
+   "c": [
+    -90.0,
+    -60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_FWD_1_-136.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    102.3,
+    112.7,
+    -136.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_-136.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    130.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_-136.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    110.0,
+    123.3,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_-136.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    116.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_-136.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    110.0,
+    113.6,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_-136.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    98.5,
+    108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_-136.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    91.3,
+    108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_-136.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    84.5,
+    108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_-136.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    81.6,
+    108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_FWD_1_-45.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    102.3,
+    112.7,
+    -45.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_-45.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    130.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_-45.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    110.0,
+    123.3,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_-45.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    116.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_-45.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    110.0,
+    113.6,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_-45.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    98.5,
+    108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_-45.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    91.3,
+    108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_-45.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    84.5,
+    108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_-45.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    81.6,
+    108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_FWD_1_10.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    102.3,
+    112.7,
+    10.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_10.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    130.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_10.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    110.0,
+    123.3,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_10.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    116.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_10.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    110.0,
+    113.6,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_10.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    98.5,
+    108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_10.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    91.3,
+    108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_10.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    84.5,
+    108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_10.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    81.6,
+    108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_FWD_1_65.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    102.3,
+    112.7,
+    65.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_65.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    130.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_65.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    110.0,
+    123.3,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_65.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    116.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_1_65.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    110.0,
+    113.6,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_65.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    98.5,
+    108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_65.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    91.3,
+    108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_65.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    84.5,
+    108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_1_65.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    81.6,
+    108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_FWD_-1_-136.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    102.3,
+    -112.7,
+    -136.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_-136.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    -130.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_-136.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    110.0,
+    -123.3,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_-136.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    -116.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_-136.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    110.0,
+    -113.6,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_-136.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    98.5,
+    -108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_-136.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    91.3,
+    -108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_-136.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    84.5,
+    -108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_-136.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    81.6,
+    -108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_FWD_-1_-45.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    102.3,
+    -112.7,
+    -45.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_-45.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    -130.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_-45.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    110.0,
+    -123.3,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_-45.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    -116.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_-45.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    110.0,
+    -113.6,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_-45.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    98.5,
+    -108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_-45.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    91.3,
+    -108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_-45.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    84.5,
+    -108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_-45.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    81.6,
+    -108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_FWD_-1_10.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    102.3,
+    -112.7,
+    10.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_10.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    -130.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_10.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    110.0,
+    -123.3,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_10.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    -116.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_10.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    110.0,
+    -113.6,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_10.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    98.5,
+    -108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_10.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    91.3,
+    -108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_10.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    84.5,
+    -108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_10.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    81.6,
+    -108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_FWD_-1_65.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    102.3,
+    -112.7,
+    65.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_65.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    -130.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_65.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    110.0,
+    -123.3,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_65.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    110.0,
+    -116.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_FWD_-1_65.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    110.0,
+    -113.6,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_65.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    98.5,
+    -108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_65.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    91.3,
+    -108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_65.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    84.5,
+    -108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_FWD_-1_65.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    81.6,
+    -108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_AFT_1_-136.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    -102.3,
+    112.7,
+    -136.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_-136.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    130.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_-136.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -110.0,
+    123.3,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_-136.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    116.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_-136.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -110.0,
+    113.6,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_-136.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -98.5,
+    108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_-136.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -91.3,
+    108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_-136.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -84.5,
+    108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_-136.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -81.6,
+    108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_AFT_1_-45.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    -102.3,
+    112.7,
+    -45.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_-45.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    130.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_-45.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -110.0,
+    123.3,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_-45.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    116.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_-45.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -110.0,
+    113.6,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_-45.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -98.5,
+    108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_-45.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -91.3,
+    108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_-45.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -84.5,
+    108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_-45.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -81.6,
+    108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_AFT_1_10.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    -102.3,
+    112.7,
+    10.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_10.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    130.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_10.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -110.0,
+    123.3,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_10.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    116.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_10.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -110.0,
+    113.6,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_10.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -98.5,
+    108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_10.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -91.3,
+    108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_10.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -84.5,
+    108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_10.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -81.6,
+    108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_AFT_1_65.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    -102.3,
+    112.7,
+    65.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_65.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    130.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_65.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -110.0,
+    123.3,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_65.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    116.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_1_65.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -110.0,
+    113.6,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_65.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -98.5,
+    108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_65.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -91.3,
+    108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_65.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -84.5,
+    108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_1_65.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -81.6,
+    108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_AFT_-1_-136.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    -102.3,
+    -112.7,
+    -136.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_-136.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    -130.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_-136.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -110.0,
+    -123.3,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_-136.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    -116.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_-136.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -110.0,
+    -113.6,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_-136.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -98.5,
+    -108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_-136.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -91.3,
+    -108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_-136.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -84.5,
+    -108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_-136.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -81.6,
+    -108.5,
+    -136.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_AFT_-1_-45.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    -102.3,
+    -112.7,
+    -45.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_-45.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    -130.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_-45.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -110.0,
+    -123.3,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_-45.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    -116.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_-45.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -110.0,
+    -113.6,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_-45.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -98.5,
+    -108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_-45.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -91.3,
+    -108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_-45.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -84.5,
+    -108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_-45.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -81.6,
+    -108.5,
+    -45.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_AFT_-1_10.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    -102.3,
+    -112.7,
+    10.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_10.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    -130.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_10.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -110.0,
+    -123.3,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_10.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    -116.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_10.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -110.0,
+    -113.6,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_10.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -98.5,
+    -108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_10.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -91.3,
+    -108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_10.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -84.5,
+    -108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_10.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -81.6,
+    -108.5,
+    10.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_BH_AFT_-1_65.0",
+   "group": "FRAME",
+   "mass_kg": 0.00733,
+   "disp_cm3": 2.72,
+   "c": [
+    -102.3,
+    -112.7,
+    65.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_65.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    -130.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_65.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -110.0,
+    -123.3,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_65.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -110.0,
+    -116.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_SP_AFT_-1_65.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -110.0,
+    -113.6,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_65.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -98.5,
+    -108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_65.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -91.3,
+    -108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_65.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -84.5,
+    -108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BH_BK_AFT_-1_65.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -81.6,
+    -108.5,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL",
+   "group": "FRAME",
+   "mass_kg": 0.10382,
+   "disp_cm3": 109.29,
+   "c": [
+    160.7,
+    0.0,
+    -80.7
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "ANGLE_KEEL_1",
+   "group": "FRAME",
+   "mass_kg": 0.01081,
+   "disp_cm3": 4.0,
+   "c": [
+    102.2,
+    12.3,
+    -45.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_1_-52.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    98.5,
+    19.0,
+    -52.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_1_-52.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    91.3,
+    19.0,
+    -52.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_1_-52.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    84.5,
+    19.0,
+    -52.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_1_-52.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    81.6,
+    19.0,
+    -52.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_1_-38.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    98.5,
+    19.0,
+    -38.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_1_-38.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    91.3,
+    19.0,
+    -38.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_1_-38.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    84.5,
+    19.0,
+    -38.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_1_-38.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    81.6,
+    19.0,
+    -38.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_KEEL_-1",
+   "group": "FRAME",
+   "mass_kg": 0.01081,
+   "disp_cm3": 4.0,
+   "c": [
+    102.2,
+    -12.3,
+    -45.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_-1_-52.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    98.5,
+    -19.0,
+    -52.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_-1_-52.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    91.3,
+    -19.0,
+    -52.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_-1_-52.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    84.5,
+    -19.0,
+    -52.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_-1_-52.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    81.6,
+    -19.0,
+    -52.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_-1_-38.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    98.5,
+    -19.0,
+    -38.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_-1_-38.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    91.3,
+    -19.0,
+    -38.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_-1_-38.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    84.5,
+    -19.0,
+    -38.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_BH_-1_-38.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    81.6,
+    -19.0,
+    -38.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_X_-52.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    111.0,
+    8.5,
+    -52.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_X_-52.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    111.0,
+    1.3,
+    -52.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_X_-52.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    111.0,
+    -8.5,
+    -52.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_X_-52.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    111.0,
+    -11.4,
+    -52.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_X_-38.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    111.0,
+    8.5,
+    -38.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_X_-38.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    111.0,
+    1.3,
+    -38.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_X_-38.0_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    111.0,
+    -8.5,
+    -38.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "KEEL_X_-38.0_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    111.0,
+    -11.4,
+    -38.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "WEB_VFL",
+   "group": "FRAME",
+   "mass_kg": 0.05673,
+   "disp_cm3": 59.71,
+   "c": [
+    55.0,
+    138.0,
+    74.2
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "INSERT_VFL_37.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00156,
+   "disp_cm3": 0.18,
+   "c": [
+    55.0,
+    135.0,
+    37.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "WEB_VFL_37.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    55.0,
+    119.5,
+    37.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "WEB_VFL_37.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00495,
+   "disp_cm3": 0.62,
+   "c": [
+    55.0,
+    124.4,
+    37.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_VFL_110.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00156,
+   "disp_cm3": 0.18,
+   "c": [
+    55.0,
+    135.0,
+    110.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "WEB_VFL_110.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    55.0,
+    119.5,
+    110.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "WEB_VFL_110.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00495,
+   "disp_cm3": 0.62,
+   "c": [
+    55.0,
+    124.4,
+    110.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "WEB_VFR",
+   "group": "FRAME",
+   "mass_kg": 0.05673,
+   "disp_cm3": 59.71,
+   "c": [
+    55.0,
+    -138.0,
+    74.2
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "INSERT_VFR_37.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00156,
+   "disp_cm3": 0.18,
+   "c": [
+    55.0,
+    -135.0,
+    37.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "WEB_VFR_37.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    55.0,
+    -119.5,
+    37.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "WEB_VFR_37.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00495,
+   "disp_cm3": 0.62,
+   "c": [
+    55.0,
+    -124.4,
+    37.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_VFR_110.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00156,
+   "disp_cm3": 0.18,
+   "c": [
+    55.0,
+    -135.0,
+    110.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "WEB_VFR_110.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    55.0,
+    -119.5,
+    110.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "WEB_VFR_110.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00495,
+   "disp_cm3": 0.62,
+   "c": [
+    55.0,
+    -124.4,
+    110.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "WEB_VRL",
+   "group": "FRAME",
+   "mass_kg": 0.05673,
+   "disp_cm3": 59.71,
+   "c": [
+    -55.0,
+    138.0,
+    74.2
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "INSERT_VRL_37.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00156,
+   "disp_cm3": 0.18,
+   "c": [
+    -55.0,
+    135.0,
+    37.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "WEB_VRL_37.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -55.0,
+    119.5,
+    37.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "WEB_VRL_37.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00495,
+   "disp_cm3": 0.62,
+   "c": [
+    -55.0,
+    124.4,
+    37.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_VRL_110.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00156,
+   "disp_cm3": 0.18,
+   "c": [
+    -55.0,
+    135.0,
+    110.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "WEB_VRL_110.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -55.0,
+    119.5,
+    110.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "WEB_VRL_110.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00495,
+   "disp_cm3": 0.62,
+   "c": [
+    -55.0,
+    124.4,
+    110.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "WEB_VRR",
+   "group": "FRAME",
+   "mass_kg": 0.05673,
+   "disp_cm3": 59.71,
+   "c": [
+    -55.0,
+    -138.0,
+    74.2
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "INSERT_VRR_37.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00156,
+   "disp_cm3": 0.18,
+   "c": [
+    -55.0,
+    -135.0,
+    37.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "WEB_VRR_37.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -55.0,
+    -119.5,
+    37.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "WEB_VRR_37.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00495,
+   "disp_cm3": 0.62,
+   "c": [
+    -55.0,
+    -124.4,
+    37.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_VRR_110.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00156,
+   "disp_cm3": 0.18,
+   "c": [
+    -55.0,
+    -135.0,
+    110.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "WEB_VRR_110.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -55.0,
+    -119.5,
+    110.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "WEB_VRR_110.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00495,
+   "disp_cm3": 0.62,
+   "c": [
+    -55.0,
+    -124.4,
+    110.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_FL",
+   "group": "FRAME",
+   "mass_kg": 0.0285,
+   "disp_cm3": 30.0,
+   "c": [
+    166.2,
+    154.0,
+    30.0
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "ANGLE_ARM_FL_135.5",
+   "group": "FRAME",
+   "mass_kg": 0.0054,
+   "disp_cm3": 2.0,
+   "c": [
+    135.5,
+    137.3,
+    42.3
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FL_135.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    135.5,
+    133.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FL_135.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    135.5,
+    126.3,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FL_135.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    135.5,
+    119.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FL_135.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    135.5,
+    116.6,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_ARM_FL_135.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00125,
+   "disp_cm3": 0.15,
+   "c": [
+    135.5,
+    143.0,
+    31.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_FL_135.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    135.5,
+    143.0,
+    38.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_FL_135.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00369,
+   "disp_cm3": 0.46,
+   "c": [
+    135.5,
+    143.0,
+    37.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_ARM_FL_162.5",
+   "group": "FRAME",
+   "mass_kg": 0.0054,
+   "disp_cm3": 2.0,
+   "c": [
+    162.5,
+    137.3,
+    42.3
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FL_162.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    162.5,
+    133.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FL_162.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    162.5,
+    126.3,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FL_162.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    162.5,
+    119.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FL_162.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    162.5,
+    116.6,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_ARM_FL_162.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00125,
+   "disp_cm3": 0.15,
+   "c": [
+    162.5,
+    143.0,
+    31.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_FL_162.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    162.5,
+    143.0,
+    38.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_FL_162.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00369,
+   "disp_cm3": 0.46,
+   "c": [
+    162.5,
+    143.0,
+    37.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_FR",
+   "group": "FRAME",
+   "mass_kg": 0.0285,
+   "disp_cm3": 30.0,
+   "c": [
+    166.2,
+    -154.0,
+    30.0
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "ANGLE_ARM_FR_135.5",
+   "group": "FRAME",
+   "mass_kg": 0.0054,
+   "disp_cm3": 2.0,
+   "c": [
+    135.5,
+    -137.3,
+    42.3
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FR_135.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    135.5,
+    -133.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FR_135.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    135.5,
+    -126.3,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FR_135.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    135.5,
+    -119.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FR_135.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    135.5,
+    -116.6,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_ARM_FR_135.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00125,
+   "disp_cm3": 0.15,
+   "c": [
+    135.5,
+    -143.0,
+    31.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_FR_135.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    135.5,
+    -143.0,
+    38.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_FR_135.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00369,
+   "disp_cm3": 0.46,
+   "c": [
+    135.5,
+    -143.0,
+    37.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_ARM_FR_162.5",
+   "group": "FRAME",
+   "mass_kg": 0.0054,
+   "disp_cm3": 2.0,
+   "c": [
+    162.5,
+    -137.3,
+    42.3
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FR_162.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    162.5,
+    -133.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FR_162.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    162.5,
+    -126.3,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FR_162.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    162.5,
+    -119.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_FR_162.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    162.5,
+    -116.6,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_ARM_FR_162.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00125,
+   "disp_cm3": 0.15,
+   "c": [
+    162.5,
+    -143.0,
+    31.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_FR_162.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    162.5,
+    -143.0,
+    38.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_FR_162.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00369,
+   "disp_cm3": 0.46,
+   "c": [
+    162.5,
+    -143.0,
+    37.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_RL",
+   "group": "FRAME",
+   "mass_kg": 0.0285,
+   "disp_cm3": 30.0,
+   "c": [
+    -166.2,
+    154.0,
+    30.0
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "ANGLE_ARM_RL_135.5",
+   "group": "FRAME",
+   "mass_kg": 0.0054,
+   "disp_cm3": 2.0,
+   "c": [
+    -135.5,
+    137.3,
+    42.3
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RL_135.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -135.5,
+    133.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RL_135.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -135.5,
+    126.3,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RL_135.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -135.5,
+    119.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RL_135.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -135.5,
+    116.6,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_ARM_RL_135.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00125,
+   "disp_cm3": 0.15,
+   "c": [
+    -135.5,
+    143.0,
+    31.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_RL_135.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -135.5,
+    143.0,
+    38.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_RL_135.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00369,
+   "disp_cm3": 0.46,
+   "c": [
+    -135.5,
+    143.0,
+    37.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_ARM_RL_162.5",
+   "group": "FRAME",
+   "mass_kg": 0.0054,
+   "disp_cm3": 2.0,
+   "c": [
+    -162.5,
+    137.3,
+    42.3
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RL_162.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -162.5,
+    133.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RL_162.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -162.5,
+    126.3,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RL_162.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -162.5,
+    119.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RL_162.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -162.5,
+    116.6,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_ARM_RL_162.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00125,
+   "disp_cm3": 0.15,
+   "c": [
+    -162.5,
+    143.0,
+    31.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_RL_162.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -162.5,
+    143.0,
+    38.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_RL_162.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00369,
+   "disp_cm3": 0.46,
+   "c": [
+    -162.5,
+    143.0,
+    37.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_RR",
+   "group": "FRAME",
+   "mass_kg": 0.0285,
+   "disp_cm3": 30.0,
+   "c": [
+    -166.2,
+    -154.0,
+    30.0
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "ANGLE_ARM_RR_135.5",
+   "group": "FRAME",
+   "mass_kg": 0.0054,
+   "disp_cm3": 2.0,
+   "c": [
+    -135.5,
+    -137.3,
+    42.3
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RR_135.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -135.5,
+    -133.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RR_135.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -135.5,
+    -126.3,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RR_135.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -135.5,
+    -119.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RR_135.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -135.5,
+    -116.6,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_ARM_RR_135.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00125,
+   "disp_cm3": 0.15,
+   "c": [
+    -135.5,
+    -143.0,
+    31.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_RR_135.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -135.5,
+    -143.0,
+    38.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_RR_135.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00369,
+   "disp_cm3": 0.46,
+   "c": [
+    -135.5,
+    -143.0,
+    37.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ANGLE_ARM_RR_162.5",
+   "group": "FRAME",
+   "mass_kg": 0.0054,
+   "disp_cm3": 2.0,
+   "c": [
+    -162.5,
+    -137.3,
+    42.3
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RR_162.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -162.5,
+    -133.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RR_162.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00573,
+   "disp_cm3": 0.72,
+   "c": [
+    -162.5,
+    -126.3,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RR_162.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -162.5,
+    -119.5,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_SP_RR_162.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    -162.5,
+    -116.6,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_ARM_RR_162.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00125,
+   "disp_cm3": 0.15,
+   "c": [
+    -162.5,
+    -143.0,
+    31.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_RR_162.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    -162.5,
+    -143.0,
+    38.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ARM_TOP_RR_162.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00369,
+   "disp_cm3": 0.46,
+   "c": [
+    -162.5,
+    -143.0,
+    37.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DVL_BRACKET",
+   "group": "SENSORS",
+   "mass_kg": 0.03466,
+   "disp_cm3": 36.48,
+   "c": [
+    180.0,
+    42.6,
+    -113.0
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "ANGLE_DVL",
+   "group": "SENSORS",
+   "mass_kg": 0.0166,
+   "disp_cm3": 6.15,
+   "c": [
+    180.0,
+    12.3,
+    -100.9
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "INSERT_DVLB_167.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00125,
+   "disp_cm3": 0.15,
+   "c": [
+    167.5,
+    18.0,
+    -112.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "DVLB_TOP_167.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    167.5,
+    18.0,
+    -104.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DVLB_TOP_167.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00369,
+   "disp_cm3": 0.46,
+   "c": [
+    167.5,
+    18.0,
+    -105.8
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_KEEL_167.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00125,
+   "disp_cm3": 0.15,
+   "c": [
+    167.5,
+    1.0,
+    -88.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "DVLB_KEEL_167.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    167.5,
+    8.5,
+    -88.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DVLB_KEEL_167.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00338,
+   "disp_cm3": 0.42,
+   "c": [
+    167.5,
+    8.0,
+    -88.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_DVLB_192.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00125,
+   "disp_cm3": 0.15,
+   "c": [
+    192.5,
+    18.0,
+    -112.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "DVLB_TOP_192.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    192.5,
+    18.0,
+    -104.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DVLB_TOP_192.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00369,
+   "disp_cm3": 0.46,
+   "c": [
+    192.5,
+    18.0,
+    -105.8
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_KEEL_192.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00125,
+   "disp_cm3": 0.15,
+   "c": [
+    192.5,
+    1.0,
+    -88.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "DVLB_KEEL_192.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    192.5,
+    8.5,
+    -88.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DVLB_KEEL_192.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00338,
+   "disp_cm3": 0.42,
+   "c": [
+    192.5,
+    8.0,
+    -88.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_CLAMP_BLOCK",
+   "group": "SENSORS",
+   "mass_kg": 0.02024,
+   "disp_cm3": 21.31,
+   "c": [
+    180.0,
+    -16.8,
+    -106.0
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "DCAM_CLAMP_CAP",
+   "group": "SENSORS",
+   "mass_kg": 0.02094,
+   "disp_cm3": 22.04,
+   "c": [
+    180.0,
+    -63.5,
+    -106.0
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "LINER_DCAM",
+   "group": "SENSORS",
+   "mass_kg": 0.00645,
+   "disp_cm3": 5.61,
+   "c": [
+    180.0,
+    -40.0,
+    -106.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "DCAM_CLAMP_146.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    146.5,
+    5.5,
+    -106.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_CLAMP_146.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.01593,
+   "disp_cm3": 1.99,
+   "c": [
+    146.5,
+    -33.5,
+    -106.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_CLAMP_146.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    146.5,
+    -75.5,
+    -106.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_CLAMP_146.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    146.5,
+    -78.4,
+    -106.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_CLAMP_213.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    213.5,
+    5.5,
+    -106.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_CLAMP_213.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.01593,
+   "disp_cm3": 1.99,
+   "c": [
+    213.5,
+    -33.5,
+    -106.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_CLAMP_213.5_washer2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    213.5,
+    -75.5,
+    -106.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_CLAMP_213.5_nut",
+   "group": "FASTENERS",
+   "mass_kg": 0.00149,
+   "disp_cm3": 0.19,
+   "c": [
+    213.5,
+    -78.4,
+    -106.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "LIGHT_BRKT_P_LOWER",
+   "group": "SENSORS",
+   "mass_kg": 0.02588,
+   "disp_cm3": 27.24,
+   "c": [
+    197.5,
+    161.9,
+    48.5
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "LIGHT_BRKT_P_CAP",
+   "group": "SENSORS",
+   "mass_kg": 0.02218,
+   "disp_cm3": 23.35,
+   "c": [
+    197.0,
+    163.9,
+    78.7
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "INSERT_LB_P_190.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00107,
+   "disp_cm3": 0.13,
+   "c": [
+    190.0,
+    134.0,
+    48.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "LB_P_190.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    190.0,
+    119.6,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "LB_P_190.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00263,
+   "disp_cm3": 0.33,
+   "c": [
+    190.0,
+    123.3,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_LB_P_204.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00107,
+   "disp_cm3": 0.13,
+   "c": [
+    204.0,
+    134.0,
+    48.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "LB_P_204.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    204.0,
+    119.6,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "LB_P_204.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00263,
+   "disp_cm3": 0.33,
+   "c": [
+    204.0,
+    123.3,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_LBC_P_139.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.0008,
+   "disp_cm3": 0.09,
+   "c": [
+    197.0,
+    139.5,
+    61.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "LBC_P_139.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    197.0,
+    139.5,
+    88.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "LBC_P_139.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00403,
+   "disp_cm3": 0.5,
+   "c": [
+    197.0,
+    139.5,
+    78.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_LBC_P_186.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.0008,
+   "disp_cm3": 0.09,
+   "c": [
+    197.0,
+    186.5,
+    61.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "LBC_P_186.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    197.0,
+    186.5,
+    88.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "LBC_P_186.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00403,
+   "disp_cm3": 0.5,
+   "c": [
+    197.0,
+    186.5,
+    78.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "LIGHT_BRKT_S_LOWER",
+   "group": "SENSORS",
+   "mass_kg": 0.02588,
+   "disp_cm3": 27.24,
+   "c": [
+    197.5,
+    -161.9,
+    48.5
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "LIGHT_BRKT_S_CAP",
+   "group": "SENSORS",
+   "mass_kg": 0.02218,
+   "disp_cm3": 23.35,
+   "c": [
+    197.0,
+    -163.9,
+    78.7
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "INSERT_LB_S_190.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00107,
+   "disp_cm3": 0.13,
+   "c": [
+    190.0,
+    -134.0,
+    48.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "LB_S_190.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    190.0,
+    -119.6,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "LB_S_190.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00263,
+   "disp_cm3": 0.33,
+   "c": [
+    190.0,
+    -123.3,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_LB_S_204.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00107,
+   "disp_cm3": 0.13,
+   "c": [
+    204.0,
+    -134.0,
+    48.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "LB_S_204.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    204.0,
+    -119.6,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "LB_S_204.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00263,
+   "disp_cm3": 0.33,
+   "c": [
+    204.0,
+    -123.3,
+    48.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_LBC_S_139.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.0008,
+   "disp_cm3": 0.09,
+   "c": [
+    197.0,
+    -139.5,
+    61.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "LBC_S_139.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    197.0,
+    -139.5,
+    88.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "LBC_S_139.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00403,
+   "disp_cm3": 0.5,
+   "c": [
+    197.0,
+    -139.5,
+    78.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_LBC_S_186.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.0008,
+   "disp_cm3": 0.09,
+   "c": [
+    197.0,
+    -186.5,
+    61.0
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "LBC_S_186.5_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00031,
+   "disp_cm3": 0.04,
+   "c": [
+    197.0,
+    -186.5,
+    88.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "LBC_S_186.5_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00403,
+   "disp_cm3": 0.5,
+   "c": [
+    197.0,
+    -186.5,
+    78.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "HULL_TUBE",
+   "group": "HULL",
+   "mass_kg": 0.746,
+   "disp_cm3": 0.0,
+   "c": [
+    20.0,
+    -0.0,
+    38.1
+   ],
+   "src": "WTE datasheet C.6"
+  },
+  {
+   "name": "FLANGE4_FWD",
+   "group": "HULL",
+   "mass_kg": 0.107,
+   "disp_cm3": 0.0,
+   "c": [
+    168.3,
+    -0.0,
+    38.2
+   ],
+   "src": "WTE datasheet C.6"
+  },
+  {
+   "name": "FLANGE4_AFT",
+   "group": "HULL",
+   "mass_kg": 0.107,
+   "disp_cm3": 0.0,
+   "c": [
+    -128.3,
+    0.0,
+    38.2
+   ],
+   "src": "WTE datasheet C.6"
+  },
+  {
+   "name": "ORING4_FWD_4.25",
+   "group": "HULL",
+   "mass_kg": 0.00123,
+   "disp_cm3": 0.0,
+   "c": [
+    154.9,
+    -0.0,
+    38.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING4_FWD_10.25",
+   "group": "HULL",
+   "mass_kg": 0.00123,
+   "disp_cm3": 0.0,
+   "c": [
+    160.9,
+    -0.0,
+    38.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING4_FWD_FACE",
+   "group": "HULL",
+   "mass_kg": 0.00099,
+   "disp_cm3": 0.0,
+   "c": [
+    176.7,
+    0.0,
+    38.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING4_AFT_4.25",
+   "group": "HULL",
+   "mass_kg": 0.00123,
+   "disp_cm3": 0.0,
+   "c": [
+    -114.9,
+    -0.0,
+    38.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING4_AFT_10.25",
+   "group": "HULL",
+   "mass_kg": 0.00123,
+   "disp_cm3": 0.0,
+   "c": [
+    -120.9,
+    -0.0,
+    38.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING4_AFT_FACE",
+   "group": "HULL",
+   "mass_kg": 0.00099,
+   "disp_cm3": 0.0,
+   "c": [
+    -136.7,
+    -0.0,
+    38.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "DOME4",
+   "group": "HULL",
+   "mass_kg": 0.066,
+   "disp_cm3": 0.0,
+   "c": [
+    199.3,
+    0.0,
+    38.0
+   ],
+   "src": "WTE datasheet C.6 81 g dome+ring, split by STEP volume"
+  },
+  {
+   "name": "DOME4_RING",
+   "group": "HULL",
+   "mass_kg": 0.015,
+   "disp_cm3": 13.1,
+   "c": [
+    181.1,
+    0.0,
+    38.0
+   ],
+   "src": "WTE datasheet C.6"
+  },
+  {
+   "name": "ENDCAP4_18H",
+   "group": "HULL",
+   "mass_kg": 0.196,
+   "disp_cm3": 0.0,
+   "c": [
+    -139.8,
+    0.0,
+    37.6
+   ],
+   "src": "WTE datasheet C.6"
+  },
+  {
+   "name": "CAP4_SCREW_0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.0,
+   "c": [
+    -140.7,
+    -46.8,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DOME4_SCREW_0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    181.4,
+    46.8,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "CAP4_SCREW_1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.0,
+   "c": [
+    -140.7,
+    -0.0,
+    92.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DOME4_SCREW_1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    181.4,
+    0.0,
+    92.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "CAP4_SCREW_2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.0,
+   "c": [
+    -140.7,
+    46.8,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DOME4_SCREW_2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    181.4,
+    -46.8,
+    65.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "CAP4_SCREW_3",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.0,
+   "c": [
+    -140.7,
+    46.8,
+    11.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DOME4_SCREW_3",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    181.4,
+    -46.8,
+    11.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "CAP4_SCREW_4",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.0,
+   "c": [
+    -140.7,
+    0.0,
+    -16.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DOME4_SCREW_4",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    181.4,
+    -0.0,
+    -16.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "CAP4_SCREW_5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.0,
+   "c": [
+    -140.7,
+    -46.8,
+    11.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DOME4_SCREW_5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    181.4,
+    46.8,
+    11.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PEN_O105_VFL",
+   "group": "HULL",
+   "mass_kg": 0.01399,
+   "disp_cm3": 5.18,
+   "c": [
+    -152.0,
+    9.7,
+    74.3
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_O135_VRL",
+   "group": "HULL",
+   "mass_kg": 0.01399,
+   "disp_cm3": 5.18,
+   "c": [
+    -152.0,
+    26.6,
+    64.6
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_O165_FL",
+   "group": "HULL",
+   "mass_kg": 0.01399,
+   "disp_cm3": 5.18,
+   "c": [
+    -152.0,
+    36.3,
+    47.7
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_O195_RL",
+   "group": "HULL",
+   "mass_kg": 0.01399,
+   "disp_cm3": 5.18,
+   "c": [
+    -152.0,
+    36.3,
+    28.3
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_O225_BATT_P",
+   "group": "HULL",
+   "mass_kg": 0.01563,
+   "disp_cm3": 5.79,
+   "c": [
+    -152.7,
+    26.6,
+    11.4
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_O75_VFR",
+   "group": "HULL",
+   "mass_kg": 0.01399,
+   "disp_cm3": 5.18,
+   "c": [
+    -152.0,
+    -9.7,
+    74.3
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_O45_VRR",
+   "group": "HULL",
+   "mass_kg": 0.01399,
+   "disp_cm3": 5.18,
+   "c": [
+    -152.0,
+    -26.6,
+    64.6
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_O15_FR",
+   "group": "HULL",
+   "mass_kg": 0.01399,
+   "disp_cm3": 5.18,
+   "c": [
+    -152.0,
+    -36.3,
+    47.7
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_O345_RR",
+   "group": "HULL",
+   "mass_kg": 0.01399,
+   "disp_cm3": 5.18,
+   "c": [
+    -152.0,
+    -36.3,
+    28.3
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_O315_BATT_S",
+   "group": "HULL",
+   "mass_kg": 0.01563,
+   "disp_cm3": 5.79,
+   "c": [
+    -152.7,
+    -26.6,
+    11.4
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_O270_SPARE",
+   "group": "HULL",
+   "mass_kg": 0.00663,
+   "disp_cm3": 2.46,
+   "c": [
+    -142.6,
+    0.0,
+    0.9
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_I180_LIGHT_P",
+   "group": "HULL",
+   "mass_kg": 0.01152,
+   "disp_cm3": 4.27,
+   "c": [
+    -146.5,
+    19.5,
+    38.0
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "WLNUT_I180",
+   "group": "HULL",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -129.7,
+    19.5,
+    39.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_I0_LIGHT_S",
+   "group": "HULL",
+   "mass_kg": 0.01152,
+   "disp_cm3": 4.27,
+   "c": [
+    -146.5,
+    -19.4,
+    38.0
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "WLNUT_I0",
+   "group": "HULL",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -129.7,
+    -19.4,
+    39.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_I240_DVL",
+   "group": "HULL",
+   "mass_kg": 0.01152,
+   "disp_cm3": 4.27,
+   "c": [
+    -146.5,
+    9.7,
+    21.2
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "WLNUT_I240",
+   "group": "HULL",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -129.7,
+    9.7,
+    22.1
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "PEN_I300_DOWNCAM",
+   "group": "HULL",
+   "mass_kg": 0.01152,
+   "disp_cm3": 4.27,
+   "c": [
+    -146.5,
+    -9.7,
+    21.2
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "WLNUT_I300",
+   "group": "HULL",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -129.7,
+    -9.7,
+    22.1
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "KILL_I60__KILL",
+   "group": "HULL",
+   "mass_kg": 0.00735,
+   "disp_cm3": 6.13,
+   "c": [
+    -153.7,
+    -9.7,
+    54.8
+   ],
+   "src": "VENDOR 1.2 g/cm3"
+  },
+  {
+   "name": "KILL_I60__ANOD",
+   "group": "HULL",
+   "mass_kg": 0.00223,
+   "disp_cm3": 0.83,
+   "c": [
+    -124.9,
+    -9.7,
+    54.8
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "WLNUT_I60",
+   "group": "HULL",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -129.7,
+    -9.7,
+    55.8
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "VENT_I120",
+   "group": "HULL",
+   "mass_kg": 0.01394,
+   "disp_cm3": 5.16,
+   "c": [
+    -154.0,
+    9.7,
+    54.8
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "VENT_PLUG_HULL",
+   "group": "HULL",
+   "mass_kg": 0.00317,
+   "disp_cm3": 2.64,
+   "c": [
+    -176.6,
+    9.7,
+    54.8
+   ],
+   "src": "VENDOR 1.2 g/cm3"
+  },
+  {
+   "name": "WLNUT_I120",
+   "group": "HULL",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -129.7,
+    9.7,
+    55.8
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BAR30",
+   "group": "HULL",
+   "mass_kg": 0.03054,
+   "disp_cm3": 3.82,
+   "c": [
+    -145.5,
+    -0.0,
+    38.0
+   ],
+   "src": "VENDOR 7.99 g/cm3"
+  },
+  {
+   "name": "WLNUT_C",
+   "group": "HULL",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -129.7,
+    0.0,
+    39.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "POD_P_TUBE",
+   "group": "PODS",
+   "mass_kg": 0.59816,
+   "disp_cm3": 0.0,
+   "c": [
+    -0.0,
+    60.0,
+    -94.9
+   ],
+   "src": "STEP 221.5 cm3 x 2.70 (datasheet 530 g; heavier used)"
+  },
+  {
+   "name": "POD_P_FLANGE_FWD",
+   "group": "PODS",
+   "mass_kg": 0.081,
+   "disp_cm3": 0.0,
+   "c": [
+    117.9,
+    60.0,
+    -94.9
+   ],
+   "src": "WTE datasheet C.6"
+  },
+  {
+   "name": "ORING3_P_FWD_4.75",
+   "group": "PODS",
+   "mass_kg": 0.00094,
+   "disp_cm3": 0.0,
+   "c": [
+    105.4,
+    60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING3_P_FWD_11.25",
+   "group": "PODS",
+   "mass_kg": 0.00094,
+   "disp_cm3": 0.0,
+   "c": [
+    111.9,
+    60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING3_P_FWD_FACE",
+   "group": "PODS",
+   "mass_kg": 0.00073,
+   "disp_cm3": 0.0,
+   "c": [
+    126.7,
+    60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "POD_P_CAP_FWD",
+   "group": "PODS",
+   "mass_kg": 0.102,
+   "disp_cm3": 0.0,
+   "c": [
+    130.7,
+    60.0,
+    -95.0
+   ],
+   "src": "WTE datasheet C.6"
+  },
+  {
+   "name": "POD_P_FWD_SCREW_0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    130.7,
+    95.8,
+    -74.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_P_FWD_SCREW_1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    130.7,
+    60.0,
+    -53.7
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_P_FWD_SCREW_2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    130.7,
+    24.2,
+    -74.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_P_FWD_SCREW_3",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    130.7,
+    24.2,
+    -115.7
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_P_FWD_SCREW_4",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    130.7,
+    60.0,
+    -136.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_P_FWD_SCREW_5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    130.7,
+    95.8,
+    -115.7
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_P_FLANGE_AFT",
+   "group": "PODS",
+   "mass_kg": 0.081,
+   "disp_cm3": 0.0,
+   "c": [
+    -117.9,
+    60.0,
+    -94.9
+   ],
+   "src": "WTE datasheet C.6"
+  },
+  {
+   "name": "ORING3_P_AFT_4.75",
+   "group": "PODS",
+   "mass_kg": 0.00094,
+   "disp_cm3": 0.0,
+   "c": [
+    -105.4,
+    60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING3_P_AFT_11.25",
+   "group": "PODS",
+   "mass_kg": 0.00094,
+   "disp_cm3": 0.0,
+   "c": [
+    -111.9,
+    60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING3_P_AFT_FACE",
+   "group": "PODS",
+   "mass_kg": 0.00073,
+   "disp_cm3": 0.0,
+   "c": [
+    -126.7,
+    60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "POD_P_CAP_AFT",
+   "group": "PODS",
+   "mass_kg": 0.097,
+   "disp_cm3": 0.0,
+   "c": [
+    -130.7,
+    60.0,
+    -95.0
+   ],
+   "src": "WTE datasheet C.6"
+  },
+  {
+   "name": "POD_P_AFT_SCREW_0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    -130.7,
+    24.2,
+    -74.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_P_AFT_SCREW_1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    -130.7,
+    60.0,
+    -53.7
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_P_AFT_SCREW_2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    -130.7,
+    95.8,
+    -74.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_P_AFT_SCREW_3",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    -130.7,
+    95.8,
+    -115.7
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_P_AFT_SCREW_4",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    -130.7,
+    60.0,
+    -136.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_P_AFT_SCREW_5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    -130.7,
+    24.2,
+    -115.7
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_P_POWER_45",
+   "group": "PODS",
+   "mass_kg": 0.01563,
+   "disp_cm3": 5.79,
+   "c": [
+    -142.7,
+    47.3,
+    -82.3
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "POD_P_NUT_45",
+   "group": "PODS",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -123.7,
+    47.3,
+    -81.3
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "POD_P_BLANK_135",
+   "group": "PODS",
+   "mass_kg": 0.00663,
+   "disp_cm3": 2.46,
+   "c": [
+    -132.6,
+    72.7,
+    -82.3
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "POD_P_NUT_135",
+   "group": "PODS",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -123.7,
+    72.7,
+    -81.3
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "POD_P_BLANK_225",
+   "group": "PODS",
+   "mass_kg": 0.00663,
+   "disp_cm3": 2.46,
+   "c": [
+    -132.6,
+    72.7,
+    -107.7
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "POD_P_NUT_225",
+   "group": "PODS",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -123.7,
+    72.7,
+    -106.8
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "POD_P_VENT",
+   "group": "PODS",
+   "mass_kg": 0.01394,
+   "disp_cm3": 5.16,
+   "c": [
+    -144.0,
+    47.3,
+    -107.7
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "POD_P_NUT_315",
+   "group": "PODS",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -123.7,
+    47.3,
+    -106.8
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BATTERY_P",
+   "group": "PODS",
+   "mass_kg": 1.2,
+   "disp_cm3": 0.0,
+   "c": [
+    0.0,
+    60.0,
+    -95.0
+   ],
+   "src": "ESTIMATED (spec 1.2 kg; vendor page mass to be confirmed)"
+  },
+  {
+   "name": "POD_S_TUBE",
+   "group": "PODS",
+   "mass_kg": 0.59816,
+   "disp_cm3": 0.0,
+   "c": [
+    -0.0,
+    -60.0,
+    -94.9
+   ],
+   "src": "STEP 221.5 cm3 x 2.70 (datasheet 530 g; heavier used)"
+  },
+  {
+   "name": "POD_S_FLANGE_FWD",
+   "group": "PODS",
+   "mass_kg": 0.081,
+   "disp_cm3": 0.0,
+   "c": [
+    117.9,
+    -60.0,
+    -94.9
+   ],
+   "src": "WTE datasheet C.6"
+  },
+  {
+   "name": "ORING3_S_FWD_4.75",
+   "group": "PODS",
+   "mass_kg": 0.00094,
+   "disp_cm3": 0.0,
+   "c": [
+    105.4,
+    -60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING3_S_FWD_11.25",
+   "group": "PODS",
+   "mass_kg": 0.00094,
+   "disp_cm3": 0.0,
+   "c": [
+    111.9,
+    -60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING3_S_FWD_FACE",
+   "group": "PODS",
+   "mass_kg": 0.00073,
+   "disp_cm3": 0.0,
+   "c": [
+    126.7,
+    -60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "POD_S_CAP_FWD",
+   "group": "PODS",
+   "mass_kg": 0.102,
+   "disp_cm3": 0.0,
+   "c": [
+    130.7,
+    -60.0,
+    -95.0
+   ],
+   "src": "WTE datasheet C.6"
+  },
+  {
+   "name": "POD_S_FWD_SCREW_0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    130.7,
+    -24.2,
+    -74.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_S_FWD_SCREW_1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    130.7,
+    -60.0,
+    -53.7
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_S_FWD_SCREW_2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    130.7,
+    -95.8,
+    -74.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_S_FWD_SCREW_3",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    130.7,
+    -95.8,
+    -115.7
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_S_FWD_SCREW_4",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    130.7,
+    -60.0,
+    -136.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_S_FWD_SCREW_5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    130.7,
+    -24.2,
+    -115.7
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_S_FLANGE_AFT",
+   "group": "PODS",
+   "mass_kg": 0.081,
+   "disp_cm3": 0.0,
+   "c": [
+    -117.9,
+    -60.0,
+    -94.9
+   ],
+   "src": "WTE datasheet C.6"
+  },
+  {
+   "name": "ORING3_S_AFT_4.75",
+   "group": "PODS",
+   "mass_kg": 0.00094,
+   "disp_cm3": 0.0,
+   "c": [
+    -105.4,
+    -60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING3_S_AFT_11.25",
+   "group": "PODS",
+   "mass_kg": 0.00094,
+   "disp_cm3": 0.0,
+   "c": [
+    -111.9,
+    -60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING3_S_AFT_FACE",
+   "group": "PODS",
+   "mass_kg": 0.00073,
+   "disp_cm3": 0.0,
+   "c": [
+    -126.7,
+    -60.0,
+    -95.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "POD_S_CAP_AFT",
+   "group": "PODS",
+   "mass_kg": 0.097,
+   "disp_cm3": 0.0,
+   "c": [
+    -130.7,
+    -60.0,
+    -95.0
+   ],
+   "src": "WTE datasheet C.6"
+  },
+  {
+   "name": "POD_S_AFT_SCREW_0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    -130.7,
+    -95.8,
+    -74.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_S_AFT_SCREW_1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    -130.7,
+    -60.0,
+    -53.7
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_S_AFT_SCREW_2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    -130.7,
+    -24.2,
+    -74.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_S_AFT_SCREW_3",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    -130.7,
+    -24.2,
+    -115.7
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_S_AFT_SCREW_4",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    -130.7,
+    -60.0,
+    -136.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_S_AFT_SCREW_5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00115,
+   "disp_cm3": 0.14,
+   "c": [
+    -130.7,
+    -95.8,
+    -115.7
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "POD_S_BLANK_45",
+   "group": "PODS",
+   "mass_kg": 0.00663,
+   "disp_cm3": 2.46,
+   "c": [
+    -132.6,
+    -72.7,
+    -82.3
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "POD_S_NUT_45",
+   "group": "PODS",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -123.7,
+    -72.7,
+    -81.3
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "POD_S_POWER_135",
+   "group": "PODS",
+   "mass_kg": 0.01563,
+   "disp_cm3": 5.79,
+   "c": [
+    -142.7,
+    -47.3,
+    -82.3
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "POD_S_NUT_135",
+   "group": "PODS",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -123.7,
+    -47.3,
+    -81.3
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "POD_S_VENT",
+   "group": "PODS",
+   "mass_kg": 0.01394,
+   "disp_cm3": 5.16,
+   "c": [
+    -144.0,
+    -47.3,
+    -107.7
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "POD_S_NUT_225",
+   "group": "PODS",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -123.7,
+    -47.3,
+    -106.8
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "POD_S_BLANK_315",
+   "group": "PODS",
+   "mass_kg": 0.00663,
+   "disp_cm3": 2.46,
+   "c": [
+    -132.6,
+    -72.7,
+    -107.7
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "POD_S_NUT_315",
+   "group": "PODS",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    -123.7,
+    -72.7,
+    -106.8
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "BATTERY_S",
+   "group": "PODS",
+   "mass_kg": 1.2,
+   "disp_cm3": 0.0,
+   "c": [
+    0.0,
+    -60.0,
+    -95.0
+   ],
+   "src": "ESTIMATED (spec 1.2 kg; vendor page mass to be confirmed)"
+  },
+  {
+   "name": "T200_FL__T200_BODY",
+   "group": "THRUSTERS",
+   "mass_kg": 0.2987,
+   "disp_cm3": 163.24,
+   "c": [
+    176.1,
+    160.9,
+    -23.5
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FL__SS",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00201,
+   "disp_cm3": 1.1,
+   "c": [
+    158.1,
+    179.0,
+    -26.7
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FL__T200_CAN",
+   "group": "THRUSTERS",
+   "mass_kg": 0.02735,
+   "disp_cm3": 14.95,
+   "c": [
+    168.7,
+    168.2,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FL__BRASS",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00122,
+   "disp_cm3": 0.67,
+   "c": [
+    183.3,
+    153.7,
+    21.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FL__PROP_CW",
+   "group": "THRUSTERS",
+   "mass_kg": 0.01472,
+   "disp_cm3": 8.04,
+   "c": [
+    173.4,
+    161.9,
+    -24.7
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "PAD_FL_5.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00744,
+   "disp_cm3": 0.93,
+   "c": [
+    183.3,
+    153.7,
+    30.1
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_FL_-4.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    176.6,
+    160.4,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_FL_14.75_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    190.0,
+    147.0,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_FL_5.25_9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    176.6,
+    147.0,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_FL_5.25_-9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    190.0,
+    160.4,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "T200_FR_s0",
+   "group": "THRUSTERS",
+   "mass_kg": 0.09532,
+   "disp_cm3": 52.09,
+   "c": [
+    167.0,
+    -170.0,
+    -24.1
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s1",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00015,
+   "disp_cm3": 0.08,
+   "c": [
+    140.8,
+    -173.7,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s2",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00015,
+   "disp_cm3": 0.08,
+   "c": [
+    163.3,
+    -196.2,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s3",
+   "group": "THRUSTERS",
+   "mass_kg": 0.02735,
+   "disp_cm3": 14.95,
+   "c": [
+    168.8,
+    -168.3,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s4",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00063,
+   "disp_cm3": 0.35,
+   "c": [
+    155.5,
+    -181.1,
+    -34.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s5",
+   "group": "THRUSTERS",
+   "mass_kg": 0.19427,
+   "disp_cm3": 106.17,
+   "c": [
+    182.1,
+    -154.9,
+    -23.2
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s6",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    176.6,
+    -147.0,
+    22.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s7",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    176.6,
+    -160.4,
+    22.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s8",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    190.0,
+    -160.4,
+    22.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s9",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    190.0,
+    -147.0,
+    22.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s10",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00071,
+   "disp_cm3": 0.39,
+   "c": [
+    183.3,
+    -153.7,
+    21.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s11",
+   "group": "THRUSTERS",
+   "mass_kg": 0.0091,
+   "disp_cm3": 4.97,
+   "c": [
+    142.5,
+    -194.6,
+    -23.2
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s12",
+   "group": "THRUSTERS",
+   "mass_kg": 6e-05,
+   "disp_cm3": 0.03,
+   "c": [
+    152.8,
+    -184.2,
+    -20.3
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s13",
+   "group": "THRUSTERS",
+   "mass_kg": 0.01472,
+   "disp_cm3": 8.04,
+   "c": [
+    173.4,
+    -161.9,
+    -24.7
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s14",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00011,
+   "disp_cm3": 0.06,
+   "c": [
+    182.1,
+    -154.9,
+    -14.5
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s15",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00021,
+   "disp_cm3": 0.11,
+   "c": [
+    159.5,
+    -200.0,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s16",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00021,
+   "disp_cm3": 0.11,
+   "c": [
+    137.0,
+    -177.5,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s17",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    168.3,
+    -168.7,
+    20.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s18",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    198.9,
+    -199.2,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s19",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    168.3,
+    -168.7,
+    -67.2
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_FR_s20",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    137.8,
+    -138.1,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "PAD_FR_5.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00744,
+   "disp_cm3": 0.93,
+   "c": [
+    183.3,
+    -153.7,
+    30.1
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_FR_-4.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    176.6,
+    -160.4,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_FR_14.75_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    190.0,
+    -147.0,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_FR_5.25_9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    190.0,
+    -160.4,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_FR_5.25_-9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    176.6,
+    -147.0,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "T200_RL_s0",
+   "group": "THRUSTERS",
+   "mass_kg": 0.09532,
+   "disp_cm3": 52.09,
+   "c": [
+    -167.0,
+    170.0,
+    -24.1
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s1",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00015,
+   "disp_cm3": 0.08,
+   "c": [
+    -140.8,
+    173.7,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s2",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00015,
+   "disp_cm3": 0.08,
+   "c": [
+    -163.3,
+    196.2,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s3",
+   "group": "THRUSTERS",
+   "mass_kg": 0.02735,
+   "disp_cm3": 14.95,
+   "c": [
+    -168.8,
+    168.3,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s4",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00063,
+   "disp_cm3": 0.35,
+   "c": [
+    -155.5,
+    181.1,
+    -34.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s5",
+   "group": "THRUSTERS",
+   "mass_kg": 0.19427,
+   "disp_cm3": 106.17,
+   "c": [
+    -182.1,
+    154.9,
+    -23.2
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s6",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    -176.6,
+    147.0,
+    22.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s7",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    -176.6,
+    160.4,
+    22.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s8",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    -190.0,
+    160.4,
+    22.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s9",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    -190.0,
+    147.0,
+    22.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s10",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00071,
+   "disp_cm3": 0.39,
+   "c": [
+    -183.3,
+    153.7,
+    21.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s11",
+   "group": "THRUSTERS",
+   "mass_kg": 0.0091,
+   "disp_cm3": 4.97,
+   "c": [
+    -142.5,
+    194.6,
+    -23.2
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s12",
+   "group": "THRUSTERS",
+   "mass_kg": 6e-05,
+   "disp_cm3": 0.03,
+   "c": [
+    -152.8,
+    184.2,
+    -20.3
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s13",
+   "group": "THRUSTERS",
+   "mass_kg": 0.01472,
+   "disp_cm3": 8.04,
+   "c": [
+    -173.4,
+    161.9,
+    -24.7
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s14",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00011,
+   "disp_cm3": 0.06,
+   "c": [
+    -182.1,
+    154.9,
+    -14.5
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s15",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00021,
+   "disp_cm3": 0.11,
+   "c": [
+    -159.5,
+    200.0,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s16",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00021,
+   "disp_cm3": 0.11,
+   "c": [
+    -137.0,
+    177.5,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s17",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    -168.3,
+    168.7,
+    20.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s18",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    -198.9,
+    199.2,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s19",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    -168.3,
+    168.7,
+    -67.2
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RL_s20",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    -137.8,
+    138.1,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "PAD_RL_5.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00744,
+   "disp_cm3": 0.93,
+   "c": [
+    -183.3,
+    153.7,
+    30.1
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_RL_-4.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -176.6,
+    160.4,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_RL_14.75_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -190.0,
+    147.0,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_RL_5.25_9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -190.0,
+    160.4,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_RL_5.25_-9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -176.6,
+    147.0,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "T200_RR__T200_BODY",
+   "group": "THRUSTERS",
+   "mass_kg": 0.2987,
+   "disp_cm3": 163.24,
+   "c": [
+    -176.1,
+    -160.9,
+    -23.5
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RR__SS",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00201,
+   "disp_cm3": 1.1,
+   "c": [
+    -158.1,
+    -179.0,
+    -26.7
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RR__T200_CAN",
+   "group": "THRUSTERS",
+   "mass_kg": 0.02735,
+   "disp_cm3": 14.95,
+   "c": [
+    -168.7,
+    -168.2,
+    -24.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RR__BRASS",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00122,
+   "disp_cm3": 0.67,
+   "c": [
+    -183.3,
+    -153.7,
+    21.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_RR__PROP_CW",
+   "group": "THRUSTERS",
+   "mass_kg": 0.01472,
+   "disp_cm3": 8.04,
+   "c": [
+    -173.4,
+    -161.9,
+    -24.7
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "PAD_RR_5.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00744,
+   "disp_cm3": 0.93,
+   "c": [
+    -183.3,
+    -153.7,
+    30.1
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_RR_-4.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -176.6,
+    -160.4,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_RR_14.75_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -190.0,
+    -147.0,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_RR_5.25_9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -176.6,
+    -147.0,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_RR_5.25_-9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -190.0,
+    -160.4,
+    30.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "T200_VFL__T200_BODY",
+   "group": "THRUSTERS",
+   "mass_kg": 0.2987,
+   "disp_cm3": 163.24,
+   "c": [
+    55.0,
+    194.5,
+    67.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFL__SS",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00201,
+   "disp_cm3": 1.1,
+   "c": [
+    54.9,
+    197.7,
+    42.3
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFL__T200_CAN",
+   "group": "THRUSTERS",
+   "mass_kg": 0.02735,
+   "disp_cm3": 14.95,
+   "c": [
+    55.0,
+    195.0,
+    57.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFL__BRASS",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00122,
+   "disp_cm3": 0.67,
+   "c": [
+    55.0,
+    149.6,
+    77.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFL__PROP_CW",
+   "group": "THRUSTERS",
+   "mass_kg": 0.01472,
+   "disp_cm3": 8.04,
+   "c": [
+    56.2,
+    195.7,
+    65.1
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "PAD_VFL_5.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00744,
+   "disp_cm3": 0.93,
+   "c": [
+    55.0,
+    134.9,
+    77.9
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VFL_-4.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    55.0,
+    134.7,
+    68.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VFL_14.75_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    55.0,
+    134.7,
+    87.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VFL_5.25_9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    64.5,
+    134.7,
+    77.9
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VFL_5.25_-9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    45.5,
+    134.7,
+    77.9
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "T200_VFR_s0",
+   "group": "THRUSTERS",
+   "mass_kg": 0.09532,
+   "disp_cm3": 52.09,
+   "c": [
+    55.0,
+    -195.1,
+    55.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s1",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00015,
+   "disp_cm3": 0.08,
+   "c": [
+    70.9,
+    -195.0,
+    33.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s2",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00015,
+   "disp_cm3": 0.08,
+   "c": [
+    39.1,
+    -195.0,
+    33.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s3",
+   "group": "THRUSTERS",
+   "mass_kg": 0.02735,
+   "disp_cm3": 14.95,
+   "c": [
+    55.0,
+    -195.0,
+    57.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s4",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00063,
+   "disp_cm3": 0.35,
+   "c": [
+    55.2,
+    -205.9,
+    38.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s5",
+   "group": "THRUSTERS",
+   "mass_kg": 0.19427,
+   "disp_cm3": 106.17,
+   "c": [
+    55.0,
+    -194.2,
+    76.3
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s6",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    64.5,
+    -149.0,
+    77.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s7",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    55.0,
+    -149.0,
+    68.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s8",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    45.5,
+    -149.0,
+    77.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s9",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    55.0,
+    -149.0,
+    87.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s10",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00071,
+   "disp_cm3": 0.39,
+   "c": [
+    55.0,
+    -150.0,
+    77.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s11",
+   "group": "THRUSTERS",
+   "mass_kg": 0.0091,
+   "disp_cm3": 4.97,
+   "c": [
+    55.0,
+    -194.2,
+    20.2
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s12",
+   "group": "THRUSTERS",
+   "mass_kg": 6e-05,
+   "disp_cm3": 0.03,
+   "c": [
+    55.0,
+    -191.3,
+    34.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s13",
+   "group": "THRUSTERS",
+   "mass_kg": 0.01472,
+   "disp_cm3": 8.04,
+   "c": [
+    56.2,
+    -195.7,
+    65.1
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s14",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00011,
+   "disp_cm3": 0.06,
+   "c": [
+    55.0,
+    -185.5,
+    76.3
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s15",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00021,
+   "disp_cm3": 0.11,
+   "c": [
+    39.1,
+    -195.0,
+    28.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s16",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00021,
+   "disp_cm3": 0.11,
+   "c": [
+    70.9,
+    -195.0,
+    28.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s17",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    55.0,
+    -151.0,
+    56.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s18",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    11.8,
+    -195.0,
+    56.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s19",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    55.0,
+    -238.2,
+    56.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VFR_s20",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    98.2,
+    -195.0,
+    56.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "PAD_VFR_5.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00744,
+   "disp_cm3": 0.93,
+   "c": [
+    55.0,
+    -134.9,
+    77.9
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VFR_-4.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    55.0,
+    -134.7,
+    68.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VFR_14.75_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    55.0,
+    -134.7,
+    87.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VFR_5.25_9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    45.5,
+    -134.7,
+    77.9
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VFR_5.25_-9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    64.5,
+    -134.7,
+    77.9
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "T200_VRL_s0",
+   "group": "THRUSTERS",
+   "mass_kg": 0.09532,
+   "disp_cm3": 52.09,
+   "c": [
+    -55.0,
+    195.1,
+    55.0
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s1",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00015,
+   "disp_cm3": 0.08,
+   "c": [
+    -70.9,
+    195.0,
+    33.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s2",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00015,
+   "disp_cm3": 0.08,
+   "c": [
+    -39.1,
+    195.0,
+    33.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s3",
+   "group": "THRUSTERS",
+   "mass_kg": 0.02735,
+   "disp_cm3": 14.95,
+   "c": [
+    -55.0,
+    195.0,
+    57.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s4",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00063,
+   "disp_cm3": 0.35,
+   "c": [
+    -55.2,
+    205.9,
+    38.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s5",
+   "group": "THRUSTERS",
+   "mass_kg": 0.19427,
+   "disp_cm3": 106.17,
+   "c": [
+    -55.0,
+    194.2,
+    76.3
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s6",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    -64.5,
+    149.0,
+    77.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s7",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    -55.0,
+    149.0,
+    68.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s8",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    -45.5,
+    149.0,
+    77.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s9",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00013,
+   "disp_cm3": 0.07,
+   "c": [
+    -55.0,
+    149.0,
+    87.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s10",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00071,
+   "disp_cm3": 0.39,
+   "c": [
+    -55.0,
+    150.0,
+    77.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s11",
+   "group": "THRUSTERS",
+   "mass_kg": 0.0091,
+   "disp_cm3": 4.97,
+   "c": [
+    -55.0,
+    194.2,
+    20.2
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s12",
+   "group": "THRUSTERS",
+   "mass_kg": 6e-05,
+   "disp_cm3": 0.03,
+   "c": [
+    -55.0,
+    191.3,
+    34.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s13",
+   "group": "THRUSTERS",
+   "mass_kg": 0.01472,
+   "disp_cm3": 8.04,
+   "c": [
+    -56.2,
+    195.7,
+    65.1
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s14",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00011,
+   "disp_cm3": 0.06,
+   "c": [
+    -55.0,
+    185.5,
+    76.3
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s15",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00021,
+   "disp_cm3": 0.11,
+   "c": [
+    -39.1,
+    195.0,
+    28.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s16",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00021,
+   "disp_cm3": 0.11,
+   "c": [
+    -70.9,
+    195.0,
+    28.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s17",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    -55.0,
+    151.0,
+    56.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s18",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    -11.8,
+    195.0,
+    56.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s19",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    -55.0,
+    238.2,
+    56.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRL_s20",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00012,
+   "disp_cm3": 0.07,
+   "c": [
+    -98.2,
+    195.0,
+    56.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "PAD_VRL_5.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00744,
+   "disp_cm3": 0.93,
+   "c": [
+    -55.0,
+    134.9,
+    77.9
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VRL_-4.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -55.0,
+    134.7,
+    68.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VRL_14.75_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -55.0,
+    134.7,
+    87.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VRL_5.25_9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -45.5,
+    134.7,
+    77.9
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VRL_5.25_-9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -64.5,
+    134.7,
+    77.9
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "T200_VRR__T200_BODY",
+   "group": "THRUSTERS",
+   "mass_kg": 0.2987,
+   "disp_cm3": 163.24,
+   "c": [
+    -55.0,
+    -194.5,
+    67.8
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRR__SS",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00201,
+   "disp_cm3": 1.1,
+   "c": [
+    -54.9,
+    -197.7,
+    42.3
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRR__T200_CAN",
+   "group": "THRUSTERS",
+   "mass_kg": 0.02735,
+   "disp_cm3": 14.95,
+   "c": [
+    -55.0,
+    -195.0,
+    57.4
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRR__BRASS",
+   "group": "THRUSTERS",
+   "mass_kg": 0.00122,
+   "disp_cm3": 0.67,
+   "c": [
+    -55.0,
+    -149.6,
+    77.9
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "T200_VRR__PROP_CW",
+   "group": "THRUSTERS",
+   "mass_kg": 0.01472,
+   "disp_cm3": 8.04,
+   "c": [
+    -56.2,
+    -195.7,
+    65.1
+   ],
+   "src": "Blue Robotics T200 page: 344 g air / 156 g water (with 1 m cable)"
+  },
+  {
+   "name": "PAD_VRR_5.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00744,
+   "disp_cm3": 0.93,
+   "c": [
+    -55.0,
+    -134.9,
+    77.9
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VRR_-4.25_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -55.0,
+    -134.7,
+    68.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VRR_14.75_0.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -55.0,
+    -134.7,
+    87.4
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VRR_5.25_9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -64.5,
+    -134.7,
+    77.9
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "PAD_VRR_5.25_-9.5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.17,
+   "c": [
+    -45.5,
+    -134.7,
+    77.9
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "LUMEN_P__ANOD",
+   "group": "SENSORS",
+   "mass_kg": 0.09218,
+   "disp_cm3": 53.12,
+   "c": [
+    190.3,
+    160.6,
+    63.5
+   ],
+   "src": "Blue Robotics Lumen: 118 g air / 50 g water"
+  },
+  {
+   "name": "LUMEN_P__LIGHT_LENS",
+   "group": "SENSORS",
+   "mass_kg": 0.02031,
+   "disp_cm3": 11.7,
+   "c": [
+    223.3,
+    160.0,
+    64.0
+   ],
+   "src": "Blue Robotics Lumen: 118 g air / 50 g water"
+  },
+  {
+   "name": "LUMEN_P__PCB",
+   "group": "SENSORS",
+   "mass_kg": 0.00267,
+   "disp_cm3": 1.54,
+   "c": [
+    212.8,
+    160.0,
+    64.1
+   ],
+   "src": "Blue Robotics Lumen: 118 g air / 50 g water"
+  },
+  {
+   "name": "LUMEN_P__SS",
+   "group": "SENSORS",
+   "mass_kg": 0.00284,
+   "disp_cm3": 1.64,
+   "c": [
+    197.5,
+    160.0,
+    64.1
+   ],
+   "src": "Blue Robotics Lumen: 118 g air / 50 g water"
+  },
+  {
+   "name": "LUMEN_S__ANOD",
+   "group": "SENSORS",
+   "mass_kg": 0.09218,
+   "disp_cm3": 53.12,
+   "c": [
+    190.3,
+    -160.6,
+    64.5
+   ],
+   "src": "Blue Robotics Lumen: 118 g air / 50 g water"
+  },
+  {
+   "name": "LUMEN_S__LIGHT_LENS",
+   "group": "SENSORS",
+   "mass_kg": 0.02031,
+   "disp_cm3": 11.7,
+   "c": [
+    223.3,
+    -160.0,
+    64.0
+   ],
+   "src": "Blue Robotics Lumen: 118 g air / 50 g water"
+  },
+  {
+   "name": "LUMEN_S__PCB",
+   "group": "SENSORS",
+   "mass_kg": 0.00267,
+   "disp_cm3": 1.54,
+   "c": [
+    212.8,
+    -160.0,
+    63.9
+   ],
+   "src": "Blue Robotics Lumen: 118 g air / 50 g water"
+  },
+  {
+   "name": "LUMEN_S__SS",
+   "group": "SENSORS",
+   "mass_kg": 0.00284,
+   "disp_cm3": 1.64,
+   "c": [
+    197.5,
+    -160.0,
+    63.9
+   ],
+   "src": "Blue Robotics Lumen: 118 g air / 50 g water"
+  },
+  {
+   "name": "DVL_A50__PEEK",
+   "group": "SENSORS",
+   "mass_kg": 0.14331,
+   "disp_cm3": 54.79,
+   "c": [
+    180.0,
+    39.7,
+    -127.0
+   ],
+   "src": "Water Linked: 170 g air / 105 g water"
+  },
+  {
+   "name": "DVL_A50__LENS",
+   "group": "SENSORS",
+   "mass_kg": 0.0154,
+   "disp_cm3": 5.89,
+   "c": [
+    180.0,
+    40.0,
+    -135.0
+   ],
+   "src": "Water Linked: 170 g air / 105 g water"
+  },
+  {
+   "name": "DVL_A50__CABLE",
+   "group": "SENSORS",
+   "mass_kg": 0.0113,
+   "disp_cm3": 4.32,
+   "c": [
+    180.0,
+    100.1,
+    -128.8
+   ],
+   "src": "Water Linked: 170 g air / 105 g water"
+  },
+  {
+   "name": "DVL_SCREW_192.0_40.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00104,
+   "disp_cm3": 0.13,
+   "c": [
+    192.0,
+    40.0,
+    -113.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DVL_SCREW_168.0_40.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00104,
+   "disp_cm3": 0.13,
+   "c": [
+    168.0,
+    40.0,
+    -113.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DVL_SCREW_180.0_52.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00104,
+   "disp_cm3": 0.13,
+   "c": [
+    180.0,
+    52.0,
+    -113.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DVL_SCREW_180.0_28.0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00104,
+   "disp_cm3": 0.13,
+   "c": [
+    180.0,
+    28.0,
+    -113.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_TUBE",
+   "group": "SENSORS",
+   "mass_kg": 0.04192,
+   "disp_cm3": 0.0,
+   "c": [
+    180.3,
+    -40.0,
+    -99.0
+   ],
+   "src": "ACRYLIC 1.19 g/cm3"
+  },
+  {
+   "name": "DCAM_FLANGE",
+   "group": "SENSORS",
+   "mass_kg": 0.03522,
+   "disp_cm3": 0.0,
+   "c": [
+    180.0,
+    -40.1,
+    -129.4
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "DCAM_WINDOW",
+   "group": "SENSORS",
+   "mass_kg": 0.01975,
+   "disp_cm3": 0.0,
+   "c": [
+    180.0,
+    -40.0,
+    -139.8
+   ],
+   "src": "VENDOR 1.19 g/cm3"
+  },
+  {
+   "name": "DCAM_CAP",
+   "group": "SENSORS",
+   "mass_kg": 0.05852,
+   "disp_cm3": 0.0,
+   "c": [
+    180.0,
+    -39.9,
+    -67.5
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "ORING2_B_2.9",
+   "group": "SENSORS",
+   "mass_kg": 0.00025,
+   "disp_cm3": 0.0,
+   "c": [
+    180.0,
+    -40.0,
+    -118.1
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING2_B_6.9",
+   "group": "SENSORS",
+   "mass_kg": 0.00025,
+   "disp_cm3": 0.0,
+   "c": [
+    180.0,
+    -40.0,
+    -122.1
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING2_T_2.9",
+   "group": "SENSORS",
+   "mass_kg": 0.00025,
+   "disp_cm3": 0.0,
+   "c": [
+    180.0,
+    -40.0,
+    -79.9
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING2_T_6.9",
+   "group": "SENSORS",
+   "mass_kg": 0.00025,
+   "disp_cm3": 0.0,
+   "c": [
+    180.0,
+    -40.0,
+    -75.9
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "ORING2_B_FACE",
+   "group": "SENSORS",
+   "mass_kg": 0.00021,
+   "disp_cm3": 0.0,
+   "c": [
+    180.0,
+    -40.0,
+    -136.0
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "DCAM_WIN_SCREW_0",
+   "group": "FASTENERS",
+   "mass_kg": 0.00036,
+   "disp_cm3": 0.04,
+   "c": [
+    202.0,
+    -27.3,
+    -141.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_WIN_SCREW_1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00036,
+   "disp_cm3": 0.04,
+   "c": [
+    180.0,
+    -14.6,
+    -141.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_WIN_SCREW_2",
+   "group": "FASTENERS",
+   "mass_kg": 0.00036,
+   "disp_cm3": 0.04,
+   "c": [
+    158.0,
+    -27.3,
+    -141.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_WIN_SCREW_3",
+   "group": "FASTENERS",
+   "mass_kg": 0.00036,
+   "disp_cm3": 0.04,
+   "c": [
+    158.0,
+    -52.7,
+    -141.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_WIN_SCREW_4",
+   "group": "FASTENERS",
+   "mass_kg": 0.00036,
+   "disp_cm3": 0.04,
+   "c": [
+    180.0,
+    -65.4,
+    -141.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_WIN_SCREW_5",
+   "group": "FASTENERS",
+   "mass_kg": 0.00036,
+   "disp_cm3": 0.04,
+   "c": [
+    202.0,
+    -52.7,
+    -141.2
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "DCAM_PEN",
+   "group": "SENSORS",
+   "mass_kg": 0.01152,
+   "disp_cm3": 4.27,
+   "c": [
+    180.0,
+    -30.0,
+    -58.5
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "DCAM_VENT",
+   "group": "SENSORS",
+   "mass_kg": 0.01394,
+   "disp_cm3": 5.16,
+   "c": [
+    180.0,
+    -50.0,
+    -51.0
+   ],
+   "src": "VENDOR 2.7 g/cm3"
+  },
+  {
+   "name": "DCAM_NUT_-30.0",
+   "group": "SENSORS",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    181.0,
+    -30.0,
+    -71.2
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "DCAM_NUT_-50.0",
+   "group": "SENSORS",
+   "mass_kg": 0.00302,
+   "disp_cm3": 0.0,
+   "c": [
+    181.0,
+    -50.0,
+    -71.2
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "DCAM_CAMERA__PCB",
+   "group": "SENSORS",
+   "mass_kg": 0.0001,
+   "disp_cm3": 0.0,
+   "c": [
+    180.0,
+    -32.5,
+    -123.4
+   ],
+   "src": "Blue Robotics: 17 g"
+  },
+  {
+   "name": "DCAM_CAMERA__LENS",
+   "group": "SENSORS",
+   "mass_kg": 0.0169,
+   "disp_cm3": 0.0,
+   "c": [
+    179.7,
+    -40.6,
+    -118.3
+   ],
+   "src": "Blue Robotics: 17 g"
+  },
+  {
+   "name": "DCAM_HOLDER",
+   "group": "SENSORS",
+   "mass_kg": 0.00347,
+   "disp_cm3": 0.0,
+   "c": [
+    180.0,
+    -40.0,
+    -102.7
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "TRAY",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.12084,
+   "disp_cm3": 0.0,
+   "c": [
+    26.4,
+    0.0,
+    16.5
+   ],
+   "src": "HDPE 0.95 g/cm3"
+  },
+  {
+   "name": "TRAY_HANGER",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.0065,
+   "disp_cm3": 0.0,
+   "c": [
+    -109.2,
+    -0.0,
+    -1.8
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "TRAY_HANGER_SCREW",
+   "group": "FASTENERS",
+   "mass_kg": 0.00093,
+   "disp_cm3": 0.0,
+   "c": [
+    -108.8,
+    -0.0,
+    -9.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "ESC_0__ESC_SHRINK",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00131,
+   "disp_cm3": 0.0,
+   "c": [
+    -74.7,
+    -28.6,
+    24.2
+   ],
+   "src": "VENDOR 1.4 g/cm3"
+  },
+  {
+   "name": "ESC_0__COPPER",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00606,
+   "disp_cm3": 0.0,
+   "c": [
+    -75.1,
+    -28.6,
+    24.3
+   ],
+   "src": "VENDOR 8.96 g/cm3"
+  },
+  {
+   "name": "ESC_0__PCB",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00113,
+   "disp_cm3": 0.0,
+   "c": [
+    -75.4,
+    -28.7,
+    23.4
+   ],
+   "src": "VENDOR 1.85 g/cm3"
+  },
+  {
+   "name": "ESC_1__ESC_SHRINK",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00131,
+   "disp_cm3": 0.0,
+   "c": [
+    -74.7,
+    -9.5,
+    24.2
+   ],
+   "src": "VENDOR 1.4 g/cm3"
+  },
+  {
+   "name": "ESC_1__COPPER",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00606,
+   "disp_cm3": 0.0,
+   "c": [
+    -75.1,
+    -9.5,
+    24.3
+   ],
+   "src": "VENDOR 8.96 g/cm3"
+  },
+  {
+   "name": "ESC_1__PCB",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00113,
+   "disp_cm3": 0.0,
+   "c": [
+    -75.4,
+    -9.6,
+    23.4
+   ],
+   "src": "VENDOR 1.85 g/cm3"
+  },
+  {
+   "name": "ESC_2__ESC_SHRINK",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00131,
+   "disp_cm3": 0.0,
+   "c": [
+    -74.7,
+    9.6,
+    24.2
+   ],
+   "src": "VENDOR 1.4 g/cm3"
+  },
+  {
+   "name": "ESC_2__COPPER",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00606,
+   "disp_cm3": 0.0,
+   "c": [
+    -75.1,
+    9.6,
+    24.3
+   ],
+   "src": "VENDOR 8.96 g/cm3"
+  },
+  {
+   "name": "ESC_2__PCB",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00113,
+   "disp_cm3": 0.0,
+   "c": [
+    -75.4,
+    9.5,
+    23.4
+   ],
+   "src": "VENDOR 1.85 g/cm3"
+  },
+  {
+   "name": "ESC_3__ESC_SHRINK",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00131,
+   "disp_cm3": 0.0,
+   "c": [
+    -74.7,
+    28.7,
+    24.2
+   ],
+   "src": "VENDOR 1.4 g/cm3"
+  },
+  {
+   "name": "ESC_3__COPPER",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00606,
+   "disp_cm3": 0.0,
+   "c": [
+    -75.1,
+    28.7,
+    24.3
+   ],
+   "src": "VENDOR 8.96 g/cm3"
+  },
+  {
+   "name": "ESC_3__PCB",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00113,
+   "disp_cm3": 0.0,
+   "c": [
+    -75.4,
+    28.6,
+    23.4
+   ],
+   "src": "VENDOR 1.85 g/cm3"
+  },
+  {
+   "name": "ESC_4__ESC_SHRINK",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00131,
+   "disp_cm3": 0.0,
+   "c": [
+    -21.7,
+    -28.6,
+    24.2
+   ],
+   "src": "VENDOR 1.4 g/cm3"
+  },
+  {
+   "name": "ESC_4__COPPER",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00606,
+   "disp_cm3": 0.0,
+   "c": [
+    -22.1,
+    -28.6,
+    24.3
+   ],
+   "src": "VENDOR 8.96 g/cm3"
+  },
+  {
+   "name": "ESC_4__PCB",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00113,
+   "disp_cm3": 0.0,
+   "c": [
+    -22.4,
+    -28.7,
+    23.4
+   ],
+   "src": "VENDOR 1.85 g/cm3"
+  },
+  {
+   "name": "ESC_5__ESC_SHRINK",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00131,
+   "disp_cm3": 0.0,
+   "c": [
+    -21.7,
+    -9.5,
+    24.2
+   ],
+   "src": "VENDOR 1.4 g/cm3"
+  },
+  {
+   "name": "ESC_5__COPPER",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00606,
+   "disp_cm3": 0.0,
+   "c": [
+    -22.1,
+    -9.5,
+    24.3
+   ],
+   "src": "VENDOR 8.96 g/cm3"
+  },
+  {
+   "name": "ESC_5__PCB",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00113,
+   "disp_cm3": 0.0,
+   "c": [
+    -22.4,
+    -9.6,
+    23.4
+   ],
+   "src": "VENDOR 1.85 g/cm3"
+  },
+  {
+   "name": "ESC_6__ESC_SHRINK",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00131,
+   "disp_cm3": 0.0,
+   "c": [
+    -21.7,
+    9.6,
+    24.2
+   ],
+   "src": "VENDOR 1.4 g/cm3"
+  },
+  {
+   "name": "ESC_6__COPPER",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00606,
+   "disp_cm3": 0.0,
+   "c": [
+    -22.1,
+    9.6,
+    24.3
+   ],
+   "src": "VENDOR 8.96 g/cm3"
+  },
+  {
+   "name": "ESC_6__PCB",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00113,
+   "disp_cm3": 0.0,
+   "c": [
+    -22.4,
+    9.5,
+    23.4
+   ],
+   "src": "VENDOR 1.85 g/cm3"
+  },
+  {
+   "name": "ESC_7__ESC_SHRINK",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00131,
+   "disp_cm3": 0.0,
+   "c": [
+    -21.7,
+    28.7,
+    24.2
+   ],
+   "src": "VENDOR 1.4 g/cm3"
+  },
+  {
+   "name": "ESC_7__COPPER",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00606,
+   "disp_cm3": 0.0,
+   "c": [
+    -22.1,
+    28.7,
+    24.3
+   ],
+   "src": "VENDOR 8.96 g/cm3"
+  },
+  {
+   "name": "ESC_7__PCB",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00113,
+   "disp_cm3": 0.0,
+   "c": [
+    -22.4,
+    28.6,
+    23.4
+   ],
+   "src": "VENDOR 1.85 g/cm3"
+  },
+  {
+   "name": "HEAT_SPREADER",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.07807,
+   "disp_cm3": 0.0,
+   "c": [
+    -48.5,
+    -0.0,
+    28.5
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "THERMAL_RING",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.04015,
+   "disp_cm3": 0.0,
+   "c": [
+    -115.7,
+    -0.0,
+    31.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "THERMAL_BRIDGE_P",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.0103,
+   "disp_cm3": 0.0,
+   "c": [
+    -104.8,
+    12.5,
+    24.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "THERMAL_BRIDGE_SCREW_P",
+   "group": "FASTENERS",
+   "mass_kg": 0.00104,
+   "disp_cm3": 0.13,
+   "c": [
+    -107.7,
+    12.5,
+    8.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "THERMAL_BRIDGE_S",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.0103,
+   "disp_cm3": 0.0,
+   "c": [
+    -104.8,
+    -12.5,
+    24.0
+   ],
+   "src": "AL6061 2.7 g/cm3"
+  },
+  {
+   "name": "THERMAL_BRIDGE_SCREW_S",
+   "group": "FASTENERS",
+   "mass_kg": 0.00104,
+   "disp_cm3": 0.13,
+   "c": [
+    -107.7,
+    -12.5,
+    8.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "SPREADER_STANDOFF_-100.0_-40.1",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00016,
+   "disp_cm3": 0.0,
+   "c": [
+    -100.0,
+    -40.1,
+    23.2
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "SPREADER_SCREW_-100.0_-40.1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.0,
+   "c": [
+    -100.0,
+    -40.1,
+    25.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_TRAY_-100.0_-40.1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00056,
+   "disp_cm3": 0.07,
+   "c": [
+    -100.0,
+    -40.1,
+    16.6
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "SPREADER_STANDOFF_-100.0_40.1",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00016,
+   "disp_cm3": 0.0,
+   "c": [
+    -100.0,
+    40.1,
+    23.2
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "SPREADER_SCREW_-100.0_40.1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.0,
+   "c": [
+    -100.0,
+    40.1,
+    25.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_TRAY_-100.0_40.1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00056,
+   "disp_cm3": 0.07,
+   "c": [
+    -100.0,
+    40.1,
+    16.6
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "SPREADER_STANDOFF_-48.5_-40.1",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00016,
+   "disp_cm3": 0.0,
+   "c": [
+    -48.5,
+    -40.1,
+    23.2
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "SPREADER_SCREW_-48.5_-40.1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.0,
+   "c": [
+    -48.5,
+    -40.1,
+    25.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_TRAY_-48.5_-40.1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00056,
+   "disp_cm3": 0.07,
+   "c": [
+    -48.5,
+    -40.1,
+    16.6
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "SPREADER_STANDOFF_-48.5_40.1",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00016,
+   "disp_cm3": 0.0,
+   "c": [
+    -48.5,
+    40.1,
+    23.2
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "SPREADER_SCREW_-48.5_40.1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.0,
+   "c": [
+    -48.5,
+    40.1,
+    25.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_TRAY_-48.5_40.1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00056,
+   "disp_cm3": 0.07,
+   "c": [
+    -48.5,
+    40.1,
+    16.6
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "SPREADER_STANDOFF_3.0_-40.1",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00016,
+   "disp_cm3": 0.0,
+   "c": [
+    3.0,
+    -40.1,
+    23.2
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "SPREADER_SCREW_3.0_-40.1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.0,
+   "c": [
+    3.0,
+    -40.1,
+    25.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_TRAY_3.0_-40.1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00056,
+   "disp_cm3": 0.07,
+   "c": [
+    3.0,
+    -40.1,
+    16.6
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "SPREADER_STANDOFF_3.0_40.1",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00016,
+   "disp_cm3": 0.0,
+   "c": [
+    3.0,
+    40.1,
+    23.2
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "SPREADER_SCREW_3.0_40.1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00138,
+   "disp_cm3": 0.0,
+   "c": [
+    3.0,
+    40.1,
+    25.3
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "INSERT_TRAY_3.0_40.1",
+   "group": "FASTENERS",
+   "mass_kg": 0.00056,
+   "disp_cm3": 0.07,
+   "c": [
+    3.0,
+    40.1,
+    16.6
+   ],
+   "src": "BRASS 8.5 g/cm3"
+  },
+  {
+   "name": "PIXHAWK_6C_MINI",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.01927,
+   "disp_cm3": 0.0,
+   "c": [
+    -45.5,
+    0.1,
+    40.0
+   ],
+   "src": "VENDOR 1.6 g/cm3"
+  },
+  {
+   "name": "PIXHAWK_PAD",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.0031,
+   "disp_cm3": 0.0,
+   "c": [
+    -48.5,
+    0.0,
+    30.8
+   ],
+   "src": "EPDM 1.15 g/cm3"
+  },
+  {
+   "name": "JETSON_PCB",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.02402,
+   "disp_cm3": 0.0,
+   "c": [
+    60.0,
+    -0.0,
+    23.3
+   ],
+   "src": "JETSON 1.9 g/cm3"
+  },
+  {
+   "name": "JETSON_FEET",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.0,
+   "c": [
+    60.0,
+    -0.0,
+    21.0
+   ],
+   "src": "JETSON 1.9 g/cm3"
+  },
+  {
+   "name": "JETSON_MODULE",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00714,
+   "disp_cm3": 0.0,
+   "c": [
+    52.0,
+    -0.0,
+    26.1
+   ],
+   "src": "JETSON 1.9 g/cm3"
+  },
+  {
+   "name": "JETSON_HEATSINK",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.03951,
+   "disp_cm3": 0.0,
+   "c": [
+    52.0,
+    -0.0,
+    31.1
+   ],
+   "src": "JETSON 1.9 g/cm3"
+  },
+  {
+   "name": "JETSON_FAN",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00768,
+   "disp_cm3": 0.0,
+   "c": [
+    52.0,
+    -0.0,
+    38.7
+   ],
+   "src": "JETSON 1.9 g/cm3"
+  },
+  {
+   "name": "JETSON_CONN",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.01878,
+   "disp_cm3": 0.0,
+   "c": [
+    96.0,
+    -2.2,
+    29.1
+   ],
+   "src": "JETSON 1.9 g/cm3"
+  },
+  {
+   "name": "BUSBAR_POS",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.01946,
+   "disp_cm3": 0.0,
+   "c": [
+    -60.0,
+    12.0,
+    12.0
+   ],
+   "src": "COPPER 8.96 g/cm3"
+  },
+  {
+   "name": "BUSBAR_NEG",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.01946,
+   "disp_cm3": 0.0,
+   "c": [
+    -60.0,
+    -12.0,
+    12.0
+   ],
+   "src": "COPPER 8.96 g/cm3"
+  },
+  {
+   "name": "XT90_20.0",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00718,
+   "disp_cm3": 0.0,
+   "c": [
+    4.1,
+    20.0,
+    7.6
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "XT90_-20.0",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00718,
+   "disp_cm3": 0.0,
+   "c": [
+    4.1,
+    -20.0,
+    7.6
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "FWD_CAMERA__PCB",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.0001,
+   "disp_cm3": 0.0,
+   "c": [
+    171.4,
+    -0.0,
+    45.5
+   ],
+   "src": "Blue Robotics: 17 g with cable"
+  },
+  {
+   "name": "FWD_CAMERA__LENS",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.0169,
+   "disp_cm3": 0.0,
+   "c": [
+    166.3,
+    0.3,
+    37.4
+   ],
+   "src": "Blue Robotics: 17 g with cable"
+  },
+  {
+   "name": "CAM_TILT_MOUNT",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.01171,
+   "disp_cm3": 0.0,
+   "c": [
+    140.0,
+    -0.1,
+    38.0
+   ],
+   "src": "VENDOR 1.2 g/cm3"
+  },
+  {
+   "name": "TILT_SERVO",
+   "group": "ELECTRONICS",
+   "mass_kg": 0.00753,
+   "disp_cm3": 0.0,
+   "c": [
+    141.6,
+    30.7,
+    38.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "FOAM_AFT",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.34775,
+   "disp_cm3": 1207.46,
+   "c": [
+    -155.0,
+    0.0,
+    121.3
+   ],
+   "src": "FOAM 0.288 g/cm3"
+  },
+  {
+   "name": "FOAM_MID",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.71386,
+   "disp_cm3": 2478.7,
+   "c": [
+    0.0,
+    0.0,
+    122.0
+   ],
+   "src": "FOAM 0.288 g/cm3"
+  },
+  {
+   "name": "FOAM_FWD",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.34775,
+   "disp_cm3": 1207.46,
+   "c": [
+    155.0,
+    0.0,
+    121.3
+   ],
+   "src": "FOAM 0.288 g/cm3"
+  },
+  {
+   "name": "FOAM_ROD_-150.0",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.01626,
+   "disp_cm3": 14.26,
+   "c": [
+    -150.0,
+    -0.0,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_-150.0_1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00298,
+   "disp_cm3": 2.61,
+   "c": [
+    -150.0,
+    138.6,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_W_-150.0_1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00027,
+   "disp_cm3": 0.23,
+   "c": [
+    -150.0,
+    130.8,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_-150.0_-1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00298,
+   "disp_cm3": 2.61,
+   "c": [
+    -150.0,
+    -138.6,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_W_-150.0_-1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00027,
+   "disp_cm3": 0.23,
+   "c": [
+    -150.0,
+    -130.8,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "FOAM_ROD_-20.0",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.01626,
+   "disp_cm3": 14.26,
+   "c": [
+    -20.0,
+    -0.0,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_-20.0_1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00298,
+   "disp_cm3": 2.61,
+   "c": [
+    -20.0,
+    138.6,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_W_-20.0_1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00027,
+   "disp_cm3": 0.23,
+   "c": [
+    -20.0,
+    130.8,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_-20.0_-1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00298,
+   "disp_cm3": 2.61,
+   "c": [
+    -20.0,
+    -138.6,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_W_-20.0_-1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00027,
+   "disp_cm3": 0.23,
+   "c": [
+    -20.0,
+    -130.8,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "FOAM_ROD_20.0",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.01626,
+   "disp_cm3": 14.26,
+   "c": [
+    20.0,
+    -0.0,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_20.0_1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00298,
+   "disp_cm3": 2.61,
+   "c": [
+    20.0,
+    138.6,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_W_20.0_1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00027,
+   "disp_cm3": 0.23,
+   "c": [
+    20.0,
+    130.8,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_20.0_-1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00298,
+   "disp_cm3": 2.61,
+   "c": [
+    20.0,
+    -138.6,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_W_20.0_-1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00027,
+   "disp_cm3": 0.23,
+   "c": [
+    20.0,
+    -130.8,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "FOAM_ROD_150.0",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.01626,
+   "disp_cm3": 14.26,
+   "c": [
+    150.0,
+    -0.0,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_150.0_1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00298,
+   "disp_cm3": 2.61,
+   "c": [
+    150.0,
+    138.6,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_W_150.0_1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00027,
+   "disp_cm3": 0.23,
+   "c": [
+    150.0,
+    130.8,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_150.0_-1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00298,
+   "disp_cm3": 2.61,
+   "c": [
+    150.0,
+    -138.6,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "WING_W_150.0_-1",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.00027,
+   "disp_cm3": 0.23,
+   "c": [
+    150.0,
+    -130.8,
+    124.0
+   ],
+   "src": "NYLON 1.14 g/cm3"
+  },
+  {
+   "name": "BALLAST_P_38.0",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.19758,
+   "disp_cm3": 24.73,
+   "c": [
+    38.0,
+    138.0,
+    -125.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BALLAST_P_38.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    38.0,
+    119.5,
+    -127.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BALLAST_P_38.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00432,
+   "disp_cm3": 0.54,
+   "c": [
+    38.0,
+    122.6,
+    -127.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BALLAST_P_78.0",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.19758,
+   "disp_cm3": 24.73,
+   "c": [
+    78.0,
+    138.0,
+    -125.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BALLAST_P_78.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    78.0,
+    119.5,
+    -127.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BALLAST_P_78.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00432,
+   "disp_cm3": 0.54,
+   "c": [
+    78.0,
+    122.6,
+    -127.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BALLAST_S_38.0",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.19758,
+   "disp_cm3": 24.73,
+   "c": [
+    38.0,
+    -138.0,
+    -125.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BALLAST_S_38.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    38.0,
+    -119.5,
+    -127.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BALLAST_S_38.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00432,
+   "disp_cm3": 0.54,
+   "c": [
+    38.0,
+    -122.6,
+    -127.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BALLAST_S_78.0",
+   "group": "FOAM_BALLAST",
+   "mass_kg": 0.19758,
+   "disp_cm3": 24.73,
+   "c": [
+    78.0,
+    -138.0,
+    -125.0
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BALLAST_S_78.0_washer",
+   "group": "FASTENERS",
+   "mass_kg": 0.00045,
+   "disp_cm3": 0.06,
+   "c": [
+    78.0,
+    -119.5,
+    -127.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "BALLAST_S_78.0_screw",
+   "group": "FASTENERS",
+   "mass_kg": 0.00432,
+   "disp_cm3": 0.54,
+   "c": [
+    78.0,
+    -122.6,
+    -127.5
+   ],
+   "src": "SS316 7.99 g/cm3"
+  },
+  {
+   "name": "CABLE_HARNESS_P",
+   "group": "CABLES",
+   "mass_kg": 0.03,
+   "disp_cm3": 0.0,
+   "c": [
+    -57.8,
+    80.8,
+    22.2
+   ],
+   "src": "PET braided sleeve \u00d818, flooded (cables counted in vendor weights)"
+  },
+  {
+   "name": "CABLE_FL_FEED",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    127.5,
+    143.0,
+    10.7
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_FL_TAIL",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -190.3,
+    37.5,
+    46.5
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_RL_FEED",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -130.9,
+    143.6,
+    10.6
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_RL_TAIL",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -191.2,
+    37.7,
+    31.6
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_VFL_FEED",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    24.3,
+    127.8,
+    35.5
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_VFL_TAIL",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -198.6,
+    19.2,
+    64.8
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_VRL_FEED",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -24.3,
+    127.8,
+    35.5
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_VRL_TAIL",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -193.0,
+    31.0,
+    58.1
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_LIGHT_P_FEED",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    136.0,
+    118.1,
+    72.2
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_LIGHT_P_TAIL",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -188.8,
+    25.9,
+    39.1
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_DVL_FEED",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    118.4,
+    117.1,
+    -55.5
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_DVL_TAIL",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -190.7,
+    20.2,
+    27.9
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_HARNESS_S",
+   "group": "CABLES",
+   "mass_kg": 0.03,
+   "disp_cm3": 0.0,
+   "c": [
+    -57.8,
+    -80.8,
+    22.2
+   ],
+   "src": "PET braided sleeve \u00d818, flooded (cables counted in vendor weights)"
+  },
+  {
+   "name": "CABLE_FR_FEED",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    127.5,
+    -143.0,
+    10.7
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_FR_TAIL",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -190.3,
+    -37.5,
+    46.5
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_RR_FEED",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -130.9,
+    -143.6,
+    10.6
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_RR_TAIL",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -191.2,
+    -37.7,
+    31.6
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_VFR_FEED",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    24.3,
+    -127.8,
+    35.5
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_VFR_TAIL",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -198.6,
+    -19.2,
+    64.8
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_VRR_FEED",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -24.3,
+    -127.8,
+    35.5
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_VRR_TAIL",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -193.0,
+    -31.0,
+    58.1
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_LIGHT_S_FEED",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    135.8,
+    -115.3,
+    73.3
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_LIGHT_S_TAIL",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -188.8,
+    -25.9,
+    39.1
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_DOWNCAM_FEED",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    123.8,
+    -79.8,
+    -22.3
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_DOWNCAM_TAIL",
+   "group": "CABLES",
+   "mass_kg": 0.0,
+   "disp_cm3": 0.0,
+   "c": [
+    -190.7,
+    -20.2,
+    27.9
+   ],
+   "src": "CABLE 0.0 g/cm3"
+  },
+  {
+   "name": "CABLE_BATT_P",
+   "group": "CABLES",
+   "mass_kg": 0.00989,
+   "disp_cm3": 6.82,
+   "c": [
+    -177.2,
+    36.8,
+    -36.0
+   ],
+   "src": "CABLE 1.45 g/cm3"
+  },
+  {
+   "name": "CABLE_BATT_S",
+   "group": "CABLES",
+   "mass_kg": 0.00989,
+   "disp_cm3": 6.82,
+   "c": [
+    -177.2,
+    -36.8,
+    -36.0
+   ],
+   "src": "CABLE 1.45 g/cm3"
+  },
+  {
+   "name": "ENVELOPE_hull",
+   "group": "ENVELOPE",
+   "mass_kg": 0.0,
+   "disp_cm3": 3296.8,
+   "c": [
+    17.0,
+    0.0,
+    38.0
+   ],
+   "src": "sealed displacement"
+  },
+  {
+   "name": "ENVELOPE_dome",
+   "group": "ENVELOPE",
+   "mass_kg": 0.0,
+   "disp_cm3": 235.41,
+   "c": [
+    196.3,
+    0.0,
+    38.0
+   ],
+   "src": "sealed displacement"
+  },
+  {
+   "name": "ENVELOPE_pod1_0",
+   "group": "ENVELOPE",
+   "mass_kg": 0.0,
+   "disp_cm3": 1410.37,
+   "c": [
+    0.0,
+    60.0,
+    -95.0
+   ],
+   "src": "sealed displacement"
+  },
+  {
+   "name": "ENVELOPE_pod1_1",
+   "group": "ENVELOPE",
+   "mass_kg": 0.0,
+   "disp_cm3": 84.73,
+   "c": [
+    126.8,
+    60.0,
+    -95.0
+   ],
+   "src": "sealed displacement"
+  },
+  {
+   "name": "ENVELOPE_pod1_2",
+   "group": "ENVELOPE",
+   "mass_kg": 0.0,
+   "disp_cm3": 84.73,
+   "c": [
+    -126.8,
+    60.0,
+    -95.0
+   ],
+   "src": "sealed displacement"
+  },
+  {
+   "name": "ENVELOPE_pod-1_0",
+   "group": "ENVELOPE",
+   "mass_kg": 0.0,
+   "disp_cm3": 1410.37,
+   "c": [
+    0.0,
+    -60.0,
+    -95.0
+   ],
+   "src": "sealed displacement"
+  },
+  {
+   "name": "ENVELOPE_pod-1_1",
+   "group": "ENVELOPE",
+   "mass_kg": 0.0,
+   "disp_cm3": 84.73,
+   "c": [
+    126.8,
+    -60.0,
+    -95.0
+   ],
+   "src": "sealed displacement"
+  },
+  {
+   "name": "ENVELOPE_pod-1_2",
+   "group": "ENVELOPE",
+   "mass_kg": 0.0,
+   "disp_cm3": 84.73,
+   "c": [
+    -126.8,
+    -60.0,
+    -95.0
+   ],
+   "src": "sealed displacement"
+  },
+  {
+   "name": "ENVELOPE_dcam",
+   "group": "ENVELOPE",
+   "mass_kg": 0.0,
+   "disp_cm3": 215.73,
+   "c": [
+    180.0,
+    -40.0,
+    -102.2
+   ],
+   "src": "sealed displacement"
+  }
+ ]
+}
